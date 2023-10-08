@@ -7,30 +7,32 @@ Pinned events are sorted in following order:
 - `Ongoing` events: from closest to farthest in the future
 - `Future` events: from closest to farthest in the future
 - `Past` events: from closest to farthest in the past
+You can also filter events based on basic search.
 
 https://github.com/voxxrin/voxxrin3/assets/603815/05525d5e-f2f9-4ae7-acad-9c84146fa46b
 
-### You can browser daily schedules
+### You can browse your event's daily schedules
 
 Talk are grouped by Timeslots (start -> end of talk), then broken down per talk formats
-Break are also displayed differently, in dedicated timeslots.
-Timeslots overlapping with other timeslots are pinpointed with a dedicated UI component
+Break are also displayed differently, in dedicated timeslots with a picture attached to it.
+Timeslots overlapping with other timeslots are pinpointed with a dedicated UI marker.
 
 https://github.com/voxxrin/voxxrin3/assets/603815/5a5d1bcc-00ce-4c36-9ad1-978ad4c4d9cb
 
 ### You can fav/unfav talks
 
 This allows to prepare your talk scheduling.
-A dedicated favorites screen is also available showing you only favorited talks.
+A dedicated favorites screen is also available showing you favorited-only talks.
 
 https://github.com/voxxrin/voxxrin3/assets/603815/ffe1626a-be16-4b40-abca-5d127c1e2d6d
 
 ### You can rate talks
 
-Only when your conference organizer enabled this feature, you should be able to rate talks.
-Only `Ongoing` or `Past` talks can be rated (a `Future` talk is not supposed to be rated).
+_Only when your conference organizer enabled this feature, you should be able to rate talks._
+
+Only `Ongoing` or `Past` talks can be rated (a `Future` talk can't be rated).
 Different (non exclusive) types of ratings are available (configurable at the conference organizer level) : linear rating, bingo, free text comment (_requires to be authenticated_)
-There is a dedicated tab allowing to see all your feedback for a given conference.
+There is a dedicated tab allowing to see all your feedbacks for a given conference.
 
 https://github.com/voxxrin/voxxrin3/assets/603815/643960ba-f77c-4079-876c-83f76071f1a3
 
@@ -52,8 +54,10 @@ https://github.com/voxxrin/voxxrin3/assets/603815/7049712e-6815-48b4-a30e-e9ca08
 
 ### Marking a talk as "to watch later"
 
+_Only when your conference organizer enabled this feature, you should be able to mark talks as "watchable later"._
+
 Watch later feature allows to be notified once the recording of the talks marked as "to watch later" is made available.
-This is typically very useful if, for a given timeslots, you favorites multiple talks but had to make a choice.
+This is typically very useful if, for a given timeslots, you favorited multiple talks but had to make a choice.
 It is also interesting, for people not attending the conference, to mark talks they would be interested to watch with this marker.
 In global user preferences, you can have an overview of all your talks marked as "watch later", and you can manage this list (removing the flag, or marking talk as "watched" so that it can disappear from the list).
 Lastly, when you're rating a talk, you will be given the possibility to mark every other favorited talks than the rated one (for both current timeslot, **but also on every other overlapping timeslots !**) as "to watch later")
@@ -62,13 +66,14 @@ Lastly, when you're rating a talk, you will be given the possibility to mark eve
 _Video to be created because there was some bugs at the moment the screen capture has been created._
 </span>
 
-### App can be white-labelle for particular conference families (example: Devoxx)
+### App can be white-labelled for particular conference families (example: Devoxx)
 
-White label apps have special configurations : 
+White label apps have special configurations :
+- They have a dedicated domain name (different than https://app.voxxr.in)
 - Some label (like, the application's name) can be customized
 - Application icon/logo can be customized
 - List of events displayed on event selector screen can also be filtered to only a subset of events (based on their event family)
-- They both share the same backend (meaning that if someone favorites a talk, total favorites count will be increments on every white label apps), however the data is scoped to the white label app domain
+- They both share the same backend (meaning that if someone favorites a talk, total favorites count will be incremented on every white label apps), however the data is scoped to the white label app domain (on the same device, you won't be able to share your personal data across white labelled apps)
 
 https://github.com/voxxrin/voxxrin3/assets/603815/841e7db3-6443-461c-9f63-44f0dcd045e8
 
