@@ -38,7 +38,7 @@ https://github.com/voxxrin/voxxrin3/assets/603815/643960ba-f77c-4079-876c-83f760
 
 ### Voxxrin 3 is offline first
 
-The app is supposed to work completely offline.
+The app has been designed to work while being completely offline.
 The only operation needed is to open an event at least once... and all of its talks will be made available while offline.
 You can even rate and fav/unfav talks whiles being offline, your actions will then be synchronized in the background once the app will be back online.
 
@@ -104,7 +104,7 @@ https://github.com/voxxrin/voxxrin3/assets/603815/246b2683-b8b0-4732-a092-4923c5
 Pre-requisite to this is to have added your talk's feedback viewer token (this should be granted by your conference organizer)
 Once registered, you will be able to access your talks' feedback through your personal user space
 Statistics should be displayed on ratings, bingo etc.
-You can also have the detailed of different feedbacks provided.
+You can also have the details of different feedbacks provided.
 Maybe in the future, you might see achievements on this page, that could be shared with other people (like, conference organizers asking for reference materials)
 
 https://github.com/voxxrin/voxxrin3/assets/603815/04dc4f88-3809-48c7-9149-a6a6eebb03f2
