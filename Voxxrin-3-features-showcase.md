@@ -13,54 +13,54 @@ https://github.com/voxxrin/voxxrin3/assets/603815/05525d5e-f2f9-4ae7-acad-9c8414
 
 ### You can browse your event's daily schedules
 
-Talk are grouped by Timeslots (start -> end of talk), then broken down per talk formats
-Break are also displayed differently, in dedicated timeslots with a picture attached to it.
-Timeslots overlapping with other timeslots are pinpointed with a dedicated UI marker.
+Talk are grouped by Timeslots (start -> end of talk), then broken down per talk formats.  
+Break are also displayed differently, in dedicated timeslots with a picture attached to it.  
+Timeslots overlapping with other timeslots are pinpointed with a dedicated UI marker.  
 
 https://github.com/voxxrin/voxxrin3/assets/603815/5a5d1bcc-00ce-4c36-9ad1-978ad4c4d9cb
 
 ### You can fav/unfav talks
 
-This allows to prepare your talk scheduling.
-A dedicated favorites screen is also available showing you favorited-only talks.
+This allows to prepare your talk scheduling.  
+A dedicated favorites screen is also available showing you favorited-only talks.  
 
 https://github.com/voxxrin/voxxrin3/assets/603815/ffe1626a-be16-4b40-abca-5d127c1e2d6d
 
 ### You can rate talks
 
-_Only when your conference organizer enabled this feature, you should be able to rate talks._
+_Only when your conference organizer enabled this feature, you should be able to rate talks._  
 
-Only `Ongoing` or `Past` talks can be rated (a `Future` talk can't be rated).
-Different (non exclusive) types of ratings are available (configurable at the conference organizer level) : linear rating, bingo, free text comment (_requires to be authenticated_)
-There is a dedicated tab allowing to see all your feedbacks for a given conference.
+Only `Ongoing` or `Past` talks can be rated (a `Future` talk can't be rated).  
+Different (non exclusive) types of ratings are available (configurable at the conference organizer level) : linear rating, bingo, free text comment (_requires to be authenticated_)  
+There is a dedicated tab allowing to see all your feedbacks for a given conference.  
 
 https://github.com/voxxrin/voxxrin3/assets/603815/643960ba-f77c-4079-876c-83f76071f1a3
 
 ### Voxxrin 3 is offline first
 
-The app has been designed to work while being completely offline.
-The only operation needed is to open an event at least once... and all of its talks will be made available while offline.
-You can even rate and fav/unfav talks whiles being offline, your actions will then be synchronized in the background once the app will be back online.
+The app has been designed to work while being completely offline.  
+The only operation needed is to open an event at least once... and all of its talks will be made available while offline.  
+You can even rate and fav/unfav talks whiles being offline, your actions will then be synchronized in the background once the app will be back online.  
 
 https://github.com/voxxrin/voxxrin3/assets/603815/83c45136-003c-4d4e-be36-f8f52afc0723
 
 ### Rooms can be hidden
 
-This can be an interesting feature for conf organizers who don't want to communicate room assignment to their speaker (to avoid deception).
-You can hide rooms, so that attendees are able to make their schedule with favorites.
-Then you can decide, based on favorites, to re-allocate talks to different rooms, THEN show the room once the final allocation has been decided.
+This can be an interesting feature for conf organizers who don't want to communicate room assignment to their speaker (to avoid deception).  
+You can hide rooms, so that attendees are able to make their schedule with favorites.  
+Then you can decide, based on favorites, to re-allocate talks to different rooms, THEN show the room once the final allocation has been decided.  
 
 https://github.com/voxxrin/voxxrin3/assets/603815/7049712e-6815-48b4-a30e-e9ca081d7f80
 
 ### Marking a talk as "to watch later"
 
-_Only when your conference organizer enabled this feature, you should be able to mark talks as "watchable later"._
+_Only when your conference organizer enabled this feature, you should be able to mark talks as "watchable later"._  
 
-Watch later feature allows to be notified once the recording of the talks marked as "to watch later" is made available.
-This is typically very useful if, for a given timeslots, you favorited multiple talks but had to make a choice.
-It is also interesting, for people not attending the conference, to mark talks they would be interested to watch with this marker.
-In global user preferences, you can have an overview of all your talks marked as "watch later", and you can manage this list (removing the flag, or marking talk as "watched" so that it can disappear from the list).
-Lastly, when you're rating a talk, you will be given the possibility to mark every other favorited talks than the rated one (for both current timeslot, **but also on every other overlapping timeslots !**) as "to watch later")
+Watch later feature allows to be notified once the recording of the talks marked as "to watch later" is made available.  
+This is typically very useful if, for a given timeslots, you favorited multiple talks but had to make a choice.  
+It is also interesting, for people not attending the conference, to mark talks they would be interested to watch with this marker.  
+In global user preferences, you can have an overview of all your talks marked as "watch later", and you can manage this list (removing the flag, or marking talk as "watched" so that it can disappear from the list).  
+Lastly, when you're rating a talk, you will be given the possibility to mark every other favorited talks than the rated one (for both current timeslot, **but also on every other overlapping timeslots !**) as "to watch later")  
 
 <span style="color:red">
 _Video to be created because there was some bugs at the moment the screen capture has been created._
@@ -79,9 +79,9 @@ https://github.com/voxxrin/voxxrin3/assets/603815/841e7db3-6443-461c-9f63-44f0dc
 
 ### A talk search engine is there
 
-Beware: at the moment, talk results for other days are not displayed yet (see #17)
-This search looks up: Talk title, ~summary~ (not available), speaker names & company 
-Semantic search will come at some point in the future
+Beware: at the moment, talk results for other days are not displayed yet (see #17)  
+This search looks up: Talk title, ~summary~ (not available), speaker names & company   
+Semantic search will come at some point in the future  
 
 https://github.com/voxxrin/voxxrin3/assets/603815/246b2683-b8b0-4732-a092-4923c527a1d1
 
@@ -101,11 +101,11 @@ https://github.com/voxxrin/voxxrin3/assets/603815/246b2683-b8b0-4732-a092-4923c5
 
 ### You can look at your talks' feedbacks
 
-Pre-requisite to this is to have added your talk's feedback viewer token (this should be granted by your conference organizer)
-Once registered, you will be able to access your talks' feedback through your personal user space
-Statistics should be displayed on ratings, bingo etc.
-You can also have the details of different feedbacks provided.
-Maybe in the future, you might see achievements on this page, that could be shared with other people (like, conference organizers asking for reference materials)
+Pre-requisite to this is to have added your talk's feedback viewer token (this should be granted by your conference organizer)  
+Once registered, you will be able to access your talks' feedback through your personal user space  
+Statistics should be displayed on ratings, bingo etc.  
+You can also have the details of different feedbacks provided.  
+Maybe in the future, you might see achievements on this page, that could be shared with other people (like, conference organizers asking for reference materials)  
 
 https://github.com/voxxrin/voxxrin3/assets/603815/04dc4f88-3809-48c7-9149-a6a6eebb03f2
 
