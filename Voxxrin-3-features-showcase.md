@@ -85,6 +85,10 @@ Semantic search will come at some point in the future
 
 https://github.com/voxxrin/voxxrin3/assets/603815/246b2683-b8b0-4732-a092-4923c527a1d1
 
+### There is even a Dark theme
+
+Currently, the light/dark theme is not congifurable (theme will be picked based on your OS preferences) but a toggle should quickly come on the User Profile page (look at [#67](https://github.com/voxxrin/voxxrin3/issues/67))
+
 
 ## As a conference organizer
 
