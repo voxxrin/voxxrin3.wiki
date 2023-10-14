@@ -269,7 +269,7 @@ All these properties are intented to provide high-level informations for your ev
   "title": "Devoxx Belgium 2023",
 ```
 
-Long title of your event.
+Long title of your event.  
 This title is used on the Events list screen.
 
 Even if this is the "long form" of the title, be aware that this title might be "cut" with an `overflow:ellipsis` if this is too long to be displayed on the user's screen.
@@ -283,7 +283,7 @@ Even if this is the "long form" of the title, be aware that this title might be 
   "headingTitle": "Devoxx BE '23",
 ```
 
-Shorter title of your event.
+Shorter title of your event.  
 This title is used on the header of the schedule, or to group your talks per event (on talks feedbacks screen for instance)
 
 
@@ -296,7 +296,7 @@ This title is used on the header of the schedule, or to group your talks per eve
   "description": "Premier Java-centric conference driving innovation and fostering developer connections.",
 ```
 
-Short description of the event, which is going to be shown on event selector screen.
+Short description of the event, which is going to be shown on event selector screen.  
 You can leave this field empty (_null_): in that case, nothing will be displayed.
 
 <img width="300" alt="Event description shown on event selector page" src="https://github.com/voxxrin/voxxrin3/assets/603815/5750da6d-5102-4e17-a3e7-3e5f20c63508">
@@ -317,7 +317,7 @@ Timezone which is going to be mostly everywhere on the schedule whenever it come
   "peopleDescription": "3200+ attendees",
 ```
 
-Small description about attendees (like, number of attendees) which are going to be displayed on pinned events on event selector screen.
+Small description about attendees (like, number of attendees) which are going to be displayed on pinned events on event selector screen.  
 You can leave this field empty (_null_): in that case, the icon will not be displayed.
 
 <img width="300" alt="People_description" src="https://github.com/voxxrin/voxxrin3/assets/603815/597883b8-34ab-47b8-8aaf-f79edced0401">
@@ -367,7 +367,8 @@ List of keyword that might be used when searching for events.
 
 Event start & end local dates (in the `yyyy-mm-dd` format) which is going to be displayed on event selector screen.
 
-**Important note**: make it consistent with `/days` field below. We're not "calculating" these fields in case we have an event covering multiple days that are not having any Voxxrin schedule (it can happen, for instance, that we have an event from thursday to saturday, with special event not requiring a voxxrin schedule on saturday).
+**Important note**: make it consistent with `/days` field below.  
+_We're **not** "calculating" these fields in case we have an event covering multiple days that are not having any Voxxrin schedule (it can happen, for instance, that we have an event from thursday to saturday, with special event not requiring a voxxrin schedule on saturday)._
 
 <img width="300" alt="Event start/end fields" src="https://github.com/voxxrin/voxxrin3/assets/603815/171c734f-7813-4c7d-a41f-012f95b77b2a">
 
