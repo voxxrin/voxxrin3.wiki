@@ -389,7 +389,7 @@ List of day identifiers which are going to be used on the schedule.
 `id` field needs to be unique (across the event) and will be used as a URL path parameter (don't put fancy characters in it).  
 `localDate` field is a `yyyy-mm-dd` formatted local date representing the day of the event in the configured event's Timezone
 
-**Important note**: you will have a different day selector wether you have a single day (no day selector) or a multi-day event.
+**Important note**: you will have a different day selector whether we're on a single day (no day selector) or a multi-day event.
 
 <img width="300" alt="Multi-days_event" src="https://github.com/voxxrin/voxxrin3/assets/603815/64b90968-3d7c-4929-b048-4f15f6005efa">
 
