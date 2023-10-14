@@ -26,7 +26,7 @@ The purpose of this page is to **exhaustively** list and explain all the propert
     "country": "Belgium",
     "city": "Antwerp"
   },
-  "keywords": [ "Devoxx", "Java", "AI", "Cloud", "Big data", "Web", "Spring Boot", "Microservices", "Kubernetes", "Docker", "Serverless", "Architecture", "Security", "Performance", "Reactive", "Functional" ],
+  "keywords": [ "Antwerp", "Devoxx", "Java", "AI", "Cloud", "Big data", "Web", "Spring Boot", "Microservices", "Kubernetes", "Docker", "Serverless", "Architecture", "Security", "Performance", "Reactive", "Functional" ],
   "start": "2023-10-02",
   "end": "2023-10-06",
   "days": [
