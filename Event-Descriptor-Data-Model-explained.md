@@ -37,7 +37,11 @@ The purpose of this page is to **exhaustively** list and explain all the propert
   "infos": {
     "eventDescription": "Kinepolis Antwerp",
     "venuePicture": "https://devoxx.be/wp-content/uploads/2023/08/kinepolis.jpeg",
-    "address": "Groenendaallaan 394, 2030 Antwerpen"
+    "address": "Groenendaallaan 394, 2030 Antwerpen",
+    "floorPlans": [
+      { "label": "Cinema Rooms", "pictureUrl": "https://s3-eu-west-1.amazonaws.com/voxxeddays/webapp/images/95c4e19e-858d-4f18-a980-1df451a089d0.jpg" },
+      { "label": "Exhibition hall", "pictureUrl": "https://s3-eu-west-1.amazonaws.com/voxxeddays/webapp/images/1737f8b6-b396-450b-a087-097535488078.jpg" }
+    ]
   },
   "socialMedias": [
     {"type": "website", "href": "https://devoxx.be/"},
