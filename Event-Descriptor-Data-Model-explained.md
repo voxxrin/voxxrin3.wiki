@@ -244,57 +244,121 @@ The purpose of this page is to **exhaustively** list and explain all the propert
 
 # Fields documentation
 
+By default, consider that every fields described below will have to be defined, except if explicitely noted as a facultative field.
+
+Note also that a **[*]** in front of the field will mean the field is **mandatory**.
+
 ## Event Family
 
-### /eventFamily
+Event Family is a concept used for events behind a Franchise, so that Organizers' rights/access management can be shared across multiple events at once.
+
+### /eventFamily [*]
+
+Put the name of your event family here.
+
+This name can only be configured at the Crawler level by **Voxxrin Administrators**: as an Organizer, you shouldn't be in control of it.
+
 
 ## Editorial description of the Event
 
-### /title
-### /headingTitle
+All these properties are intented to provide high-level informations for your event, generally displayed on the Event List selector home screen.
+
+### /title [*]
+
+```
+  "title": "Devoxx Belgium 2023",
+```
+
+Long title of your event.
+This title is used on the Events list screen
+
+<img width="300" alt="Event title example" src="https://github.com/voxxrin/voxxrin3/assets/603815/e2f0003e-82a0-4c48-a32e-ee6b833910e1">
+
+
+### /headingTitle [*]
+
+```
+  "headingTitle": "Devoxx BE '23",
+```
+
+Shorter title of your event.
+This title is used on the header of the schedule, or to group your talks per event (on talks feedbacks screen for instance)
+
+
+<img width="300" alt="Event headingTitle example on event selector screen" src="https://github.com/voxxrin/voxxrin3/assets/603815/06ba1039-2463-4179-8d8d-c8da03fcfcf2">
+<img width="300" alt="Event headingTitle example on talks with feedbacks screen" src="https://github.com/voxxrin/voxxrin3/assets/603815/114f832b-650b-4eae-9bca-36191531c9cf">
+
 ### /description
-### /timezone
+
+```
+  "description": "Premier Java-centric conference driving innovation and fostering developer connections.",
+```
+
+Short description of the event, which is going to be shown on event selector screen.
+You can leave this field empty (_null_): in that case, nothing will be displayed.
+
+<img width="300" alt="Event description shown on event selector page" src="https://github.com/voxxrin/voxxrin3/assets/603815/5750da6d-5102-4e17-a3e7-3e5f20c63508">
+
+### /timezone [*]
+
+```
+  "timezone": "Europe/Brussels",
+```
+
+Timezone which is going to be mostly everywhere on the schedule whenever it comes to displaying Dates & Times in the event's local timezone.
+
+<img width="300" alt="Timezone_used_under_the_hood" src="https://github.com/voxxrin/voxxrin3/assets/603815/fefcd9b9-7f1d-445b-9a6e-0cd50c70d572">
+
 ### /peopleDescription
+
+```
+  "peopleDescription": "3200+ attendees",
+```
+
+Small description about attendees (like, number of attendees) which are going to be displayed on pinned events on event selector screen.
+You can leave this field empty (_null_): in that case, the icon will not be displayed.
+
+<img width="300" alt="People_description" src="https://github.com/voxxrin/voxxrin3/assets/603815/200d92e8-9684-49b3-a153-a322054bc9d0">
+
+
 ### /websiteUrl
 ### /location
 ### /keywords
-### /start & /end
-### /days
+### /start & /end [*]
+### /days [*]
 
 ## Information about the event for attendees
 
-### /infos/eventDescription
-### /infos/venuePicture
+### /infos/eventDescription [_deprecated_]
+### /infos/venuePicture [_deprecated_]
 ### /infos/address
 ### /infos/floorPlans
 ### /socialMedias
 ### /sponsors
 
 
-### TODO: To be added
-
 ## Event Features configuration
 
-### /features/favoritesEnabled
-### /features/roomsDisplayed
-### /features/remindMeOnceVideosAreAvailableEnabled
+### /features/favoritesEnabled [*]
+### /features/roomsDisplayed [*]
+### /features/remindMeOnceVideosAreAvailableEnabled [*]
 ### /features/showInfosTab
-### /features/hideLanguages
-### /features/ratings/scale
-### /features/ratings/bingo
+### /features/hideLanguages [*]
+### /features/ratings/scale [*]
+### /features/ratings/bingo [*]
 ### /features/ratings/free-text
 ### /features/ratings/custom-scale
 ### /features/topRatedTalks
 
 ## Event global theme customization
 
-### /logoUrl
-### /backgroundUrl
-### /theming/colors
+### /logoUrl [*]
+### /backgroundUrl [*]
+### /theming/colors [*]
 
 ## Event Schedule configuration & theming
 
-### /supportedTalkLanguages
-### /rooms
-### /talkTracks
-### /talkFormats
+### /supportedTalkLanguages [*]
+### /rooms [*]
+### /talkTracks [*]
+### /talkFormats [*]
