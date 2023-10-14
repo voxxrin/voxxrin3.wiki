@@ -318,7 +318,7 @@ Timezone which is going to be mostly everywhere on the schedule whenever it come
 Small description about attendees (like, number of attendees) which are going to be displayed on pinned events on event selector screen.
 You can leave this field empty (_null_): in that case, the icon will not be displayed.
 
-<img width="300" alt="People_description" src="https://github.com/voxxrin/voxxrin3/assets/603815/200d92e8-9684-49b3-a153-a322054bc9d0">
+<img width="300" alt="People_description" src="https://github.com/voxxrin/voxxrin3/assets/603815/597883b8-34ab-47b8-8aaf-f79edced0401">
 
 
 ### /websiteUrl
