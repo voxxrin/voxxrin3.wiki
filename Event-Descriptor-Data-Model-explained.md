@@ -1,5 +1,7 @@
 The Event Descriptor is used to globally configure your event in Voxxrin.
 
+Its main objective is to provide **clear documentation for Event Organizers**, so that they can configure their event as effectively as possible in Voxxrin
+
 This data is generally supplied when your **event is crawled**: 
 - Either **"automatically"**, when the crawler you are using is able to fetch the information from your site, from an API, etc.
 - Or in the **crawler configuration** when the information required cannot be retrieved by any automated means.
