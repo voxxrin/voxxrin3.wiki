@@ -368,7 +368,7 @@ List of keyword that might be used when searching for events.
 Event start & end local dates (in the `yyyy-mm-dd` format) which is going to be displayed on event selector screen.
 
 **Important note**: make it consistent with `/days` field below.  
-_We're **not** "calculating" these fields in case we have an event covering multiple days that are not having any Voxxrin schedule (it can happen, for instance, that we have an event from thursday to saturday, with special event not requiring a voxxrin schedule on saturday)._
+_We're **not** "calculating" these fields (from `/days`) in case we have an event covering multiple days that are not having any Voxxrin schedule (it can happen, for instance, that we have an event from thursday to saturday, with special event not requiring a voxxrin schedule on saturday)._
 
 <img width="300" alt="Event start/end fields" src="https://github.com/voxxrin/voxxrin3/assets/603815/171c734f-7813-4c7d-a41f-012f95b77b2a">
 
