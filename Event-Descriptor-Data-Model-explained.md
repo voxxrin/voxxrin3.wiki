@@ -9,8 +9,9 @@ The purpose of this page is to **exhaustively** list and explain all the propert
 ## Event Descriptor Data Sample
 
 <details>
-  <summary></summary>
-  ```
+  <summary>Devoxx BE 2023 Event Descriptor Sample</summary>
+
+```json
 {
   "eventFamily": "devoxx",
   "title": "Devoxx Belgium 2023",
@@ -137,5 +138,63 @@ The purpose of this page is to **exhaustively** list and explain all the propert
     { "id": "956", "title": "Closing keynote", "duration": "PT45m", "themeColor": "#3EDDEF" }
   ]
 }
-  ```
+```
+
 </details>
+
+# Fields documentation
+
+## Event Family
+
+### /eventFamily
+
+## Editorial description of the Event
+
+### /title
+### /headingTitle
+### /description
+### /timezone
+### /peopleDescription
+### /websiteUrl
+### /location
+### /keywords
+### /start & /end
+### /days
+
+## Information about the event for attendees
+
+### /infos/eventDescription
+### /infos/venuePicture
+### /infos/address
+### /infos/floorPlans
+### /socialMedias
+### /sponsors
+
+
+### TODO: To be added
+
+## Event Features configuration
+
+### /features/favoritesEnabled
+### /features/roomsDisplayed
+### /features/remindMeOnceVideosAreAvailableEnabled
+### /features/showInfosTab
+### /features/hideLanguages
+### /features/ratings/scale
+### /features/ratings/bingo
+### /features/ratings/free-text
+### /features/ratings/custom-scale
+### /features/topRatedTalks
+
+## Event global theme customization
+
+### /logoUrl
+### /backgroundUrl
+### /theming/colors
+
+## Event Schedule configuration & theming
+
+### /supportedTalkLanguages
+### /rooms
+### /talkTracks
+### /talkFormats
