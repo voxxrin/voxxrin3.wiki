@@ -270,7 +270,9 @@ All these properties are intented to provide high-level informations for your ev
 ```
 
 Long title of your event.
-This title is used on the Events list screen
+This title is used on the Events list screen.
+
+Even if this is the "long form" of the title, be aware that this title might be "cut" with an `overflow:ellipsis` if this is too long to be displayed on the user's screen.
 
 <img width="300" alt="Event title example" src="https://github.com/voxxrin/voxxrin3/assets/603815/e2f0003e-82a0-4c48-a32e-ee6b833910e1">
 
@@ -321,11 +323,77 @@ You can leave this field empty (_null_): in that case, the icon will not be disp
 <img width="300" alt="People_description" src="https://github.com/voxxrin/voxxrin3/assets/603815/597883b8-34ab-47b8-8aaf-f79edced0401">
 
 
-### /websiteUrl
+### /websiteUrl [_deprecated_]
+
+```
+  "websiteUrl": "https://devoxx.be",
+```
+
+Website which is going to be used when clicking on the event list.
+
+This field has been **deprecated** in favour of /socialMedias[type='website'] entry.
+
+
 ### /location
+
+```
+  "location": {
+    "country": "Belgium",
+    "city": "Antwerp"
+  },
+```
+
+Event's (geographical) location that is going to be displayed on event selector screen.
+
+<img width="300" alt="Event_location" src="https://github.com/voxxrin/voxxrin3/assets/603815/dba795fd-378b-4076-bf12-b47f6421f201">
+
 ### /keywords
+
+```
+  "keywords": [ "Devoxx", "Java", "AI", "Cloud", "Big data", "Web", "Spring Boot", "Microservices", "Kubernetes", "Docker", "Serverless", "Architecture", "Security", "Performance", "Reactive", "Functional" ],
+```
+
+List of keyword that might be used when searching for events.
+
+<img width="300" alt="Searching for keywords" src="https://github.com/voxxrin/voxxrin3/assets/603815/5c55b06b-1539-4e36-90a6-a2e8a9473c8f">
+
+
 ### /start & /end [*]
+
+```
+  "start": "2023-10-02",
+  "end": "2023-10-06",
+```
+
+Event start & end local dates (in the `yyyy-mm-dd` format) which is going to be displayed on event selector screen.
+
+**Important note**: make it consistent with `/days` field below.
+
+<img width="300" alt="Event start/end fields" src="https://github.com/voxxrin/voxxrin3/assets/603815/171c734f-7813-4c7d-a41f-012f95b77b2a">
+
+
 ### /days [*]
+
+```
+  "days": [
+    { "id": "monday", "localDate": "2023-10-02" },
+    { "id": "tuesday", "localDate": "2023-10-03" },
+    { "id": "wednesday", "localDate": "2023-10-04" },
+    { "id": "thursday", "localDate": "2023-10-05" },
+    { "id": "friday", "localDate": "2023-10-06" }
+  ],
+```
+
+List of day identifiers which are going to be used on the schedule.
+
+`id` field needs to be unique (across the event) and will be used as a URL path parameter (don't put fancy characters in it).
+`localDate` field is a `yyyy-mm-dd` formatted local date representing the day of the event in the configured event's Timezone
+
+**Important note**: you will have a different day selector wether you have a single day (no day selector) or a multi-day event.
+
+<img width="300" alt="Multi-days_event" src="https://github.com/voxxrin/voxxrin3/assets/603815/64b90968-3d7c-4929-b048-4f15f6005efa">
+
+<img width="300" alt="Single-day_event" src="https://github.com/voxxrin/voxxrin3/assets/603815/12cca283-7064-4370-be8f-744c534d8cc5">
 
 ## Information about the event for attendees
 
