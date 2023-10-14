@@ -16,9 +16,15 @@ The purpose of this page is to **exhaustively** list and explain all the propert
   "eventFamily": "devoxx",
   "title": "Devoxx Belgium 2023",
   "headingTitle": "Devoxx Belgium 2023",
+  "description": null,
   "timezone": "Europe/Brussels",
   "peopleDescription": null,
   "websiteUrl": "https://devoxx.be",
+  "location": {
+    "country": "Belgium",
+    "city": "Antwerp"
+  },
+  "keywords": [ "Devoxx", "Java", "AI", "Cloud", "Big data", "Web", "Spring Boot", "Microservices", "Kubernetes", "Docker", "Serverless", "Architecture", "Security", "Performance", "Reactive", "Functional" ],
   "start": "2023-10-02",
   "end": "2023-10-06",
   "days": [
@@ -28,34 +34,103 @@ The purpose of this page is to **exhaustively** list and explain all the propert
     { "id": "thursday", "localDate": "2023-10-05" },
     { "id": "friday", "localDate": "2023-10-06" }
   ],
-  "description": null,
   "infos": {
     "eventDescription": "Kinepolis Antwerp",
-    "venuePicture": "https://devoxx.be/wp-content/uploads/2023/08/kinepolis.jpeg"
+    "venuePicture": "https://devoxx.be/wp-content/uploads/2023/08/kinepolis.jpeg",
+    "address": "Groenendaallaan 394, 2030 Antwerpen"
   },
-  "location": {
-    "country": "Belgium",
-    "city": "Antwerp"
-  },
-  "logoUrl": "https://devoxx.be/wp-content/uploads/2019/05/DEVOXX-Name-Only-TransparentBackground.png",
-  "backgroundUrl": "https://devoxx.be/wp-content/uploads/2023/06/time-min.jpg",
-  "rooms": [
-    { "id": "1160", "title": "Room 4" },
-    { "id": "1159", "title": "Room 5" },
-    { "id": "1158", "title": "Room 6" },
-    { "id": "1156", "title": "Room 8" },
-    { "id": "1155", "title": "Room 9" },
-    { "id": "1157", "title": "Room 7" },
-    { "id": "1151", "title": "BOF 1"  },
-    { "id": "1152", "title": "BOF 2"  },
-    { "id": "1161", "title": "Room 3" },
-    { "id": "1154", "title": "Room 10"}
+  "socialMedias": [
+    {"type": "website", "href": "https://devoxx.be/"},
+    {"type": "twitter", "href": "https://twitter.com/devoxx"},
+    {"type": "mastodon", "href": "https://mastodon.social/@devoxx"},
+    {"type": "instagram", "href": "https://www.instagram.com/devoxxbe/"},
+    {"type": "youtube", "href": "https://www.youtube.com/@DevoxxForever"},
+    {"type": "facebook", "href": "https://www.facebook.com/devoxxcom"},
+    {"type": "linkedin", "href": "https://www.linkedin.com/company/9185591"},
+    {"type": "flickr", "href": "https://www.flickr.com/photos/bejug/albums"},
+    {"type": "github", "href": "https://github.com/devoxx"}
   ],
-  "keywords": [ "Devoxx", "Java", "AI", "Cloud", "Big data", "Web", "Spring Boot", "Microservices", "Kubernetes", "Docker", "Serverless", "Architecture", "Security", "Performance", "Reactive", "Functional" ],
+  "sponsors": [
+    {
+      "type": "Platinium", "typeColor": "#E5E4E2", "typeFontColor": "black",
+      "sponsorships": [
+        {"name": "ING", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/INGLogo.jpg", "href": "https://www.ing.be/en/retail"},
+        {"name": "Jetbrains", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/jetbrains.jpg", "href": "https://www.jetbrains.com/"},
+        {"name": "AWS", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/07/aws.jpg", "href": "https://aws.amazon.com/"},
+        {"name": "Google Cloud", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/07/GoogleCloud.jpg", "href": "https://cloud.google.com/"},
+        {"name": "Oracle", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/09/Oracle.jpg", "href": "https://www.oracle.com/java/"}
+      ]
+    }, {
+      "type": "Gold", "typeColor": "#ffd700",
+      "sponsorships": [
+        { "name": "IO Digital", "href": "https://www.iodigital.com/nl", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/io.jpg" },
+        { "name": "Smals", "href": "https://www.smals.be/nl", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/smalict.jpg" },
+        { "name": "DXC", "href": "https://dxc.com/us/en", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/dxctechnology.jpg" },
+        { "name": "Red Hat", "href": "https://www.redhat.com/en", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/RedHat.jpg" },
+        { "name": "Sonarsource", "href": "https://www.sonarsource.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/sonar.jpg" },
+        { "name": "Splunk", "href": "http://www.splunk.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/splunk-2023.jpg" },
+        { "name": "VMWare Tanzu", "href": "https://tanzu.vmware.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/07/VMWare.jpg" },
+        { "name": "Gitlab", "href": "https://gitlab.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/08/GitLab.jpg" }
+      ]
+    }, {
+      "type": "Silver", "typeColor": "#c0c0c0",
+      "sponsorships": [
+        { "name": "Infosupport", "href": "https://www.infosupport.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/infisupport.jpg" },
+        { "name": "Redis", "href": "https://redis.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/redis.jpg" },
+        { "name": "Gatling", "href": "https://gatling.io/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/gatling.jpg" },
+        { "name": "Vaadin", "href": "https://vaadin.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/vaadin.jpg" },
+        { "name": "Couchbase", "href": "https://www.couchbase.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/couchbase.jpg" },
+        { "name": "Netcompany", "href": "https://www.netcompany-intrasoft.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/netcompany.jpg" },
+        { "name": "Klarrio", "href": "https://www.klarrio.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/kalrrio.jpg" },
+        { "name": "Azul", "href": "https://www.azul.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/azul.jpg" },
+        { "name": "Arhs", "href": "https://www.arhs-group.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/arngroup.jpg" },
+        { "name": "ASML", "href": "http://www.asml.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/asml.jpg" },
+        { "name": "Contrast Security", "href": "http://www.contrastsecurity.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/Contrast.jpg" },
+        { "name": "Apryse", "href": "http://www.apryse.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/apryse.jpg" },
+        { "name": "Trend Miner", "href": "https://www.trendminer.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/08/TrendMiner.jpg" },
+        { "name": "Bellsoft", "href": "https://bell-sw.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/09/bellsoft.jpg" }
+      ]
+    }, {
+      "type": "Bronze", "typeColor": "#cd7f32",
+      "sponsorships": [
+        { "name": "Continuum", "href": "https://www.continuum.be/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/continuum.jpg" },
+        { "name": "XPlore Group", "href": "https://www.xploregroup.be/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/xploregroup.jpg" },
+        { "name": "Tobania", "href": "https://www.tobania.be/en-gb/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/tobania.jpg" },
+        { "name": "Sofico", "href": "https://www.sofico.global/en", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/sofico.jpg" },
+        { "name": "Atomicjar", "href": "https://www.atomicjar.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/08/AtomicJar.jpg" },
+        { "name": "Payara", "href": "https://www.payara.fish/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/payara.jpg" },
+        { "name": "Mateco", "href": "http://mateco-it.be/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/mateco.jpg" },
+        { "name": "Cheops", "href": "https://www.cheops.com/en/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/cheops.jpg" },
+        { "name": "Sourcegraph", "href": "https://about.sourcegraph.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/sourcegraph.jpg" },
+        { "name": "Gradle", "href": "https://gradle.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/08/gradle.jpg" },
+        { "name": "ACA Group", "href": "https://www.acagroup.be/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/acagroup.jpg" },
+        { "name": "Oniryx", "href": "https://oniryx.be/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/oniryx.jpg" },
+        { "name": "Axxes", "href": "https://www.axxes.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/axxes.jpg" },
+        { "name": "Positive Thinking company", "href": "https://positivethinking.tech/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/07/PositiveThinkingCompany.jpg" }
+      ]
+    }, {
+      "type": "Registration partner", "typeColor": "#165CE3",
+      "sponsorships": [
+        { "name": "Swicket", "href": "https://swicket.io/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/swicket-300x189.jpg" },
+        { "name": "Clever cloud", "href": "https://www.clever-cloud.com/en/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/clevercloud-300x189.jpg" }
+      ]
+    }, {
+      "type": "Friends", "typeColor": "#008000",
+      "sponsorships": [
+        { "name": "Voxxed", "href": "https://voxxeddays.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/voxxed.jpg" },
+        { "name": "BE JuG", "href": "https://www.meetup.com/belgian-java-user-group/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/BeJUG.jpeg" },
+        { "name": "Brussels JUG", "href": "https://www.meetup.com/brujug/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/BruJUG.jpg" },
+        { "name": "jobrunr", "href": "https://www.jobrunr.io/en/?tab=developer", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/Jobrunr.jpg" },
+        { "name": "Timefold", "href": "https://timefold.ai/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/timefold.jpg" }
+      ]
+    }
+  ],
   "features": {
-    "hideLanguages": [],
     "favoritesEnabled": true,
     "roomsDisplayed": true,
+    "remindMeOnceVideosAreAvailableEnabled": false,
+    "showInfosTab": true,
+    "hideLanguages": [],
     "ratings": {
       "scale": {
         "enabled": true,
@@ -70,6 +145,7 @@ The purpose of this page is to **exhaustively** list and explain all the propert
       },
       "bingo": {
         "enabled": true,
+        "isPublic": false,
         "choices": [
           { "id": "1", "label": "Difficult to understand" },
           { "id": "2", "label": "Too fast" },
@@ -98,8 +174,14 @@ The purpose of this page is to **exhaustively** list and explain all the propert
         ]
       }
     },
-    "remindMeOnceVideosAreAvailableEnabled": false
+    "topRatedTalks": {
+      "minimumNumberOfRatingsToBeConsidered": 10,
+      "minimumAverageScoreToBeConsidered": 3,
+      "numberOfDailyTopTalksConsidered": 10
+    }
   },
+  "logoUrl": "https://devoxx.be/wp-content/uploads/2019/05/DEVOXX-Name-Only-TransparentBackground.png",
+  "backgroundUrl": "https://devoxx.be/wp-content/uploads/2023/06/time-min.jpg",
   "theming": {
     "colors": {
       "secondaryContrastHex": "#FFFFFF",
@@ -110,6 +192,21 @@ The purpose of this page is to **exhaustively** list and explain all the propert
       "primaryContrastHex": "#FFFFFF"
     }
   },
+  "supportedTalkLanguages": [
+    { "id": "en", "themeColor": "#165CE3", "label": "EN" }
+  ],
+  "rooms": [
+    { "id": "1160", "title": "Room 4" },
+    { "id": "1159", "title": "Room 5" },
+    { "id": "1158", "title": "Room 6" },
+    { "id": "1156", "title": "Room 8" },
+    { "id": "1155", "title": "Room 9" },
+    { "id": "1157", "title": "Room 7" },
+    { "id": "1151", "title": "BOF 1"  },
+    { "id": "1152", "title": "BOF 2"  },
+    { "id": "1161", "title": "Room 3" },
+    { "id": "1154", "title": "Room 10"}
+  ],
   "talkTracks": [
     { "id": "1251", "themeColor": "#AFA003", "title": "Architecture" },
     { "id": "1252", "themeColor": "#1246B0", "title": "Data & AI" },
@@ -121,9 +218,6 @@ The purpose of this page is to **exhaustively** list and explain all the propert
     { "id": "1256", "themeColor": "#6441CA", "title": "Server Side Java" },
     { "id": "1255", "themeColor": "#147D73", "title": "Security" },
     { "id": "1253", "themeColor": "#9F0E3A", "title": "People & Culture" }
-  ],
-  "supportedTalkLanguages": [
-    { "id": "en", "themeColor": "#165CE3", "label": "EN" }
   ],
   "talkFormats": [
     { "id": "951", "title": "Conference", "duration": "PT50m", "themeColor": "#165CE3" },
