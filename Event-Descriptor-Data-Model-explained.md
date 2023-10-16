@@ -339,13 +339,20 @@ This field has been **deprecated** in favour of /socialMedias[type='website'] en
 ```
   "location": {
     "country": "Belgium",
-    "city": "Antwerp"
+    "city": "Antwerp",
+    "address": "Groenendaallaan 394, 2030 Antwerpen",
   },
 ```
 
 Event's (geographical) location that is going to be displayed on event selector screen.
 
 <img width="300" alt="Event_location" src="https://github.com/voxxrin/voxxrin3/assets/603815/dba795fd-378b-4076-bf12-b47f6421f201">
+
+These informations will also be displayed on your Event's Infos tab.
+
+<img width="300" alt="Address_in_Infos_tab" src="https://github.com/voxxrin/voxxrin3/assets/603815/0fb2f8f5-d9b5-4c9d-895f-7a5ab1f7d937">
+
+
 
 ### /keywords
 
@@ -398,12 +405,97 @@ List of day identifiers which are going to be used on the schedule.
 
 ## Information about the event for attendees
 
+Most of information in this section is linked to the Event Schedule Screen's Infos tab.
+
 ### /infos/eventDescription [_deprecated_]
+
+Don't use this deprecated field, use [/description](#description) instead.
+
 ### /infos/venuePicture [_deprecated_]
-### /infos/address
+
+Don't use this deprecated field, use [/infos/floorPlans](#infosfloorplans) instead.
+
 ### /infos/floorPlans
-### /socialMedias
-### /sponsors
+
+```
+  "infos": {
+    ...
+    "floorPlans": [
+      { "label": "Cinema Rooms", "pictureUrl": "https://s3-eu-west-1.amazonaws.com/voxxeddays/webapp/images/95c4e19e-858d-4f18-a980-1df451a089d0.jpg" },
+      { "label": "Exhibition hall", "pictureUrl": "https://s3-eu-west-1.amazonaws.com/voxxeddays/webapp/images/1737f8b6-b396-450b-a087-097535488078.jpg" }
+    ],
+    ...
+  }
+```
+
+List of plans for your events, showing your rooms, sponsors, and venue.
+
+TODO: Screenshots to be added (_once implemented_)
+
+### /infos/socialMedias
+
+```
+  "infos": {
+    ....
+    "socialMedias": [
+      {"type": "website", "href": "https://devoxx.be/"},
+      {"type": "twitter", "href": "https://twitter.com/devoxx"},
+      {"type": "mastodon", "href": "https://mastodon.social/@devoxx"},
+      {"type": "instagram", "href": "https://www.instagram.com/devoxxbe/"},
+      {"type": "youtube", "href": "https://www.youtube.com/@DevoxxForever"},
+      {"type": "facebook", "href": "https://www.facebook.com/devoxxcom"},
+      {"type": "linkedin", "href": "https://www.linkedin.com/company/9185591"},
+      {"type": "flickr", "href": "https://www.flickr.com/photos/bejug/albums"},
+      {"type": "github", "href": "https://github.com/devoxx"}
+    ],
+    ....
+  }
+```
+
+List of Social medias URLs used for your event.  
+Currently supported social media types are described [in SocialMediaType utility type](https://github.com/voxxrin/voxxrin3/blob/main/shared/type-utils.d.ts#L15).  
+
+
+<img width="300" alt="Event_social_medias" src="https://github.com/voxxrin/voxxrin3/assets/603815/dcb0d8a3-5161-45a1-b261-45dbd9550c7a">
+
+
+### /infos/sponsors
+
+```
+  "infos": {
+    ....
+    "sponsors": [
+      {
+        "type": "Platinium", "typeColor": "#E5E4E2", "typeFontColor": "black",
+        "sponsorships": [
+          {"name": "ING", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/INGLogo.jpg", "href": "https://www.ing.be/en/retail"},
+          {"name": "Jetbrains", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/jetbrains.jpg", "href": "https://www.jetbrains.com/"},
+          {"name": "AWS", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/07/aws.jpg", "href": "https://aws.amazon.com/"},
+          {"name": "Google Cloud", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/07/GoogleCloud.jpg", "href": "https://cloud.google.com/"},
+          {"name": "Oracle", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/09/Oracle.jpg", "href": "https://www.oracle.com/java/"}
+        ]
+      }, {
+        "type": "Gold", "typeColor": "#ffd700",
+        "sponsorships": [
+          { "name": "IO Digital", "href": "https://www.iodigital.com/nl", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/io.jpg" },
+          { "name": "Smals", "href": "https://www.smals.be/nl", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/smalict.jpg" },
+          { "name": "DXC", "href": "https://dxc.com/us/en", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/dxctechnology.jpg" },
+          { "name": "Red Hat", "href": "https://www.redhat.com/en", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/RedHat.jpg" },
+          { "name": "Sonarsource", "href": "https://www.sonarsource.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/05/sonar.jpg" },
+          { "name": "Splunk", "href": "http://www.splunk.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/06/splunk-2023.jpg" },
+          { "name": "VMWare Tanzu", "href": "https://tanzu.vmware.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/07/VMWare.jpg" },
+          { "name": "Gitlab", "href": "https://gitlab.com/", "logoUrl": "https://devoxx.be/wp-content/uploads/2023/08/GitLab.jpg" }
+        ]
+      }, ....
+    ]
+    ....
+  }
+```
+
+List of Sponsors for your events, grouped by levels.  
+
+<img width="300" alt="Cursor_and_Firebase_Emulator_Suite" src="https://github.com/voxxrin/voxxrin3/assets/603815/47f2fb69-895c-4fa6-9636-fc938142c619">
+
 
 
 ## Event Features configuration
