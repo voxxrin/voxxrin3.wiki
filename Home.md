@@ -3,3 +3,4 @@ Welcome to the Voxxrin v3 wiki !
 
 [Features showcase](https://github.com/voxxrin/voxxrin3/wiki/Voxxrin-3-features-showcase)
 
+[Event Descriptor Data Model (for Organizers)](https://github.com/voxxrin/voxxrin3/wiki/Event-Descriptor-Data-Model-explained)
