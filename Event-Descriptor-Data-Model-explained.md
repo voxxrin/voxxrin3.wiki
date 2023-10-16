@@ -405,15 +405,16 @@ List of day identifiers which are going to be used on the schedule.
 
 ## Information about the event for attendees
 
-Most of information in this section is linked to the Event Schedule Screen's Infos tab.
+Most of information in this section is linked to the Event's Infos tab.  
+**Important note**: in order to show this Infos tab, you will need to enable **[/features/showInfosTab](#featuresshowinfostab) feature flag**.
 
 ### /infos/eventDescription [_deprecated_]
 
-Don't use this deprecated field, use [/description](#description) instead.
+**Please don't use this deprecated field**, use [/description](#description) instead.
 
 ### /infos/venuePicture [_deprecated_]
 
-Don't use this deprecated field, use [/infos/floorPlans](#infosfloorplans) instead.
+**Please don't use this deprecated field**, use [/infos/floorPlans](#infosfloorplans) instead.
 
 ### /infos/floorPlans
 
