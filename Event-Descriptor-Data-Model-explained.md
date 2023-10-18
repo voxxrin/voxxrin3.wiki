@@ -546,6 +546,7 @@ This feature flag allows to configure this.
 <img width="300" alt="Rooms_displayed_on_favorites_screen" src="https://github.com/voxxrin/voxxrin3/assets/603815/41c52d89-6fb1-4793-99ee-5eb4d355f06d">
 
 
+
 ### /features/remindMeOnceVideosAreAvailableEnabled [*]
 
 ```
