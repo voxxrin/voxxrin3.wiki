@@ -261,7 +261,7 @@ This name can only be configured at the Crawler level by **Voxxrin Administrator
 
 ## Editorial description of the Event
 
-All these properties are intented to provide high-level informations for your event, generally displayed on the Event List selector home screen.
+All these properties are intended to provide high-level informations for your event, generally displayed on the Event List selector home screen.
 
 ### /title [*]
 
@@ -498,12 +498,77 @@ List of Sponsors for your events, grouped by levels.
 <img width="300" alt="Cursor_and_Firebase_Emulator_Suite" src="https://github.com/voxxrin/voxxrin3/assets/603815/47f2fb69-895c-4fa6-9636-fc938142c619">
 
 
-
 ## Event Features configuration
 
+All these properties are intended to provide feature flags for your event.
+
 ### /features/favoritesEnabled [*]
+
+```
+  "features": {
+    ...
+    "favoritesEnabled": true,
+    ...
+  }
+```
+
+Allows to enable favorites button (and stats) on your event talks.  
+Note that by enable this feature, you also enable "Favorites" Event's tab.  
+Not sure if this really makes sense to NOT enable this feature.
+
+<img width="300" alt="Favorites_feature_flag" src="https://github.com/voxxrin/voxxrin3/assets/603815/07151f9b-502e-419b-8793-1f242fa3e895">
+
+<img width="300" alt="Favorites_on_talk_details" src="https://github.com/voxxrin/voxxrin3/assets/603815/24ab7659-9874-45b2-8369-80e12608035a">
+
+
 ### /features/roomsDisplayed [*]
+
+```
+  "features": {
+    ...
+    "roomsDisplayed": true,
+    ...
+  }
+```
+
+Show (or hide) room on Schedule.  
+A lot of conferences organize their timeslots without allocating talks to rooms because they need attendees (favourites) votes to allocate most favorited talks on largest rooms.  
+
+This feature flag allows to configure this.  
+
+<img width="300" alt="Room_hidden_on_schedule_screen" src="https://github.com/voxxrin/voxxrin3/assets/603815/2eaf9449-2bcb-49fe-8d9d-2707b92a8f10">
+<img width="300" alt="Rooms_on_talk_details" src="https://github.com/voxxrin/voxxrin3/assets/603815/9d6487d4-5411-4f22-8736-c94f4df01882">
+<img width="300" alt="Room_hidden_on_favorites_screen" src="https://github.com/voxxrin/voxxrin3/assets/603815/d5857287-c2df-4e9a-8c2a-c73729dfa551">
+
+
+<img width="300" alt="Room_displayed_on_schedule" src="https://github.com/voxxrin/voxxrin3/assets/603815/7e9dd025-4a2c-4232-a0bb-65ac03ccc3bf">
+<img width="300" alt="Rooms_displayed_on_talk_details" src="https://github.com/voxxrin/voxxrin3/assets/603815/04ed84c2-68db-403d-9ac0-e4ab9015a1a8">
+<img width="300" alt="Rooms_displayed_on_favorites_screen" src="https://github.com/voxxrin/voxxrin3/assets/603815/41c52d89-6fb1-4793-99ee-5eb4d355f06d">
+
+
 ### /features/remindMeOnceVideosAreAvailableEnabled [*]
+
+```
+  "features": {
+    ...
+    "remindMeOnceVideosAreAvailableEnabled": true,
+    ...
+  }
+```
+
+Enable (or disable) "watch later" feature.  
+This feature allows attendees to mark talks as "to be watched later", for instance when they favourited multiple talk on the same timeslot.  
+
+Enabling this feature will have multiple impacts:
+- A "watch button" will be displayed on schedule page.  
+  In case Feedbacks are enabled (through [/features/ratings/*](#featuresratingsscale-) flags), there will no longer be any "quick feedback" button on Schedule Page ("watch later" and "quick feedback" are mutually exclusive on schedule talks).  
+  This is done on purpose, because we want to avoid "quick feedbacks" direct link given that we want to ask for "watch later" talks when clicking on timeslot-level feedback button.
+- When clicking on timeslot-level feedback button, a new step will be introduced prior to rating talk.  
+  This step will allow to mark **other favourited talks** as "to watch later".  
+
+
+
+
 ### /features/showInfosTab
 ### /features/hideLanguages [*]
 ### /features/ratings/scale [*]
