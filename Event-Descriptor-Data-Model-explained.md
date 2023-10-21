@@ -576,9 +576,41 @@ _**TODO**: Add watch later personal screens once implemented_
 
 ### /features/showInfosTab
 
+```
+  "features": {
+    ...
+    "showInfosTab": true,
+    ...
+  }
+```
+
+Allows to show "Infos" tab on Selected Event screen.  
+This screen shows various information about the event (venue infos, sponsors, social medias etc.)  
+
+
+<img width="300" alt="Infos_tab" src="https://github.com/voxxrin/voxxrin3/assets/603815/2575c0a3-5dca-4e2b-b6ba-cca1f4a7b41b">
 
 
 ### /features/hideLanguages [*]
+
+```
+  "features": {
+    ...
+    "hideLanguages": [ "FR" ],
+    ...
+  }
+```
+
+This field contains a list of [/supportedTalkLanguages](#supportedtalklanguages-)' `id` field.  
+
+This allows to hide some of the languages in the UI: this is particularly useful when you have 2 languages during your event, and you consider one of them as the "(implicitely) default language" (you should hide it in the UI)  
+
+Note that when you have a **single [/supportedTalkLanguages](#supportedtalklanguages-) entry**, language **will be hidden by default** (no need to configure this /features/hideLanguages field)
+
+
+<img width="300" alt="Showing_EN_lang_on_event" src="https://github.com/voxxrin/voxxrin3/assets/603815/ff4f1cfb-cd18-49de-b247-5c1930371314">
+
+
 ### /features/ratings/scale [*]
 ### /features/ratings/bingo [*]
 ### /features/ratings/free-text
