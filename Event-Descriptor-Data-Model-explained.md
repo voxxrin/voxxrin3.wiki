@@ -560,7 +560,7 @@ This feature flag allows to configure this.
 Enable (or disable) "watch later" feature.  
 This feature allows attendees to mark talks as "to be watched later", for instance when they favourited multiple talk on the same timeslot.  
 
-Enabling this feature will have multiple impacts:
+Enabling this feature will have multiple impacts:  
 - A "watch button" will be displayed on schedule page.  
   In case Feedbacks are enabled (through [/features/ratings/*](#featuresratingsscale-) flags), there will no longer be any "quick feedback" button on Schedule Page ("watch later" and "quick feedback" are mutually exclusive on schedule talks).  
   This is done on purpose, because we want to avoid "quick feedbacks" direct link given that we want to ask for "watch later" talks when clicking on timeslot-level feedback button.
@@ -568,9 +568,16 @@ Enabling this feature will have multiple impacts:
   This step will allow to mark **other favourited talks** as "to watch later".  
 
 
+<img width="300" alt="Watch_later_disabled_on_schedule" src="https://github.com/voxxrin/voxxrin3/assets/603815/eccd8612-46ee-48eb-b171-0df104fc963b">
 
+<img width="300" alt="Watch_later_enabled_on_schedule_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/925f309d-7219-4fa8-963b-2abb499d6222">
+
+_**TODO**: Add watch later personal screens once implemented_
 
 ### /features/showInfosTab
+
+
+
 ### /features/hideLanguages [*]
 ### /features/ratings/scale [*]
 ### /features/ratings/bingo [*]
