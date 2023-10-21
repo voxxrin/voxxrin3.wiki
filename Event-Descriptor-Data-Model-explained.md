@@ -610,12 +610,55 @@ Note that when you have a **single [/supportedTalkLanguages](#supportedtalklangu
 
 <img width="300" alt="Showing_EN_lang_on_event" src="https://github.com/voxxrin/voxxrin3/assets/603815/ff4f1cfb-cd18-49de-b247-5c1930371314">
 
+### /features/topRatedTalks
+
+## /features/ratings/* [*]
+
+This section allows to configure Feedbacks ratings in Voxxrin.  
+
+Feedbacks will be **enabled** if and only if **at least one `ratings` child node** has its **`enabled` flag** set to **true**.  
+
+Enabling feedbacks implies following changes in the UI:  
+- Adds a per-timeslot button on Schedule tab, only on **PAST** timeslots
+- Adds a Floating Action Button on Schedule tab, allowing to chose a **PAST** timeslot to rate
+- Adds a quick feedback per-talk button on Schedule tab, only if [/features/remindMeOnceVideosAreAvailableEnabled](#featuresremindMeOnceVideosAreAvailableEnabled-) flag is `false`
+- Adds a `Feedbacks` tab on your Event's page
+
+A showcase of the Feedback feature can be seen on the [Showcase page](https://github.com/voxxrin/voxxrin3/wiki/Voxxrin-3-features-showcase#you-can-rate-talks) in the wiki.  
+
 
 ### /features/ratings/scale [*]
+
+```
+  "features": {
+    **
+    "ratings": {
+      "scale": {
+        "enabled": true,
+        "icon": "star",
+        "labels": [
+          "There are rooms for improvement",
+          "Talk was OK",
+          "Good talk",
+          "Great talk",
+          "Amazing talk"
+        ]
+      },
+      **
+    },
+    **
+```
+
+This feature allows to configure **linear rating** on your event, allowing to rate a talk from 1 to X (X being deduced from a number of choices).  
+
+<img width="300" alt="No_linear_scale_entered_yet" src="https://github.com/voxxrin/voxxrin3/assets/603815/b529818d-5f3c-4ab1-8d3d-540c219c33e6">
+
+<img width="300" alt="Linear_scale_entered" src="https://github.com/voxxrin/voxxrin3/assets/603815/64241c8f-5bee-4766-a281-09c512a50263">
+
+
 ### /features/ratings/bingo [*]
 ### /features/ratings/free-text
 ### /features/ratings/custom-scale
-### /features/topRatedTalks
 
 ## Event global theme customization
 
