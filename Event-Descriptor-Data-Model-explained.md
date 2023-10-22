@@ -614,13 +614,13 @@ Note that when you have a **single [/supportedTalkLanguages](#supportedtalklangu
 
 ```
   "features": {
-    **
+    ...
     "topRatedTalks": {
       "minimumNumberOfRatingsToBeConsidered": 10,
       "minimumAverageScoreToBeConsidered": 3,
       "numberOfDailyTopTalksConsidered": 10
     },
-    **
+    ...
   },
 ```
 
@@ -649,7 +649,7 @@ A showcase of the Feedback feature can be seen on the [Showcase page](https://gi
 
 ```
   "features": {
-    **
+    ...
     "ratings": {
       "scale": {
         "enabled": true,
@@ -662,9 +662,9 @@ A showcase of the Feedback feature can be seen on the [Showcase page](https://gi
           "Amazing talk"
         ]
       },
-      **
+      ...
     },
-    **
+    ...
 ```
 
 This feature allows to configure **linear rating** on your event, allowing to rate a talk from 1 to X (X being deduced from a number of choices).  
@@ -675,8 +675,94 @@ This feature allows to configure **linear rating** on your event, allowing to ra
 
 
 ### /features/ratings/bingo [*]
+
+```
+  "features": {
+    ...
+    "ratings": {
+      ...
+      "bingo": {
+        "enabled": true,
+        "isPublic": false,
+        "choices": [
+          { "id": "1", "label": "Difficult to understand" },
+          { "id": "2", "label": "Too fast" },
+          { "id": "3", "label": "Not enough demos/samples" },
+          { "id": "4", "label": "Complicated" },
+          { "id": "5", "label": "Too slow" },
+          { "id": "33", "label": "Learned something new" },
+          { "id": "56", "label": "This was fun!" },
+          { "id": "68", "label": "Very interesting" },
+          { "id": "85", "label": "Awesome content" },
+          { "id": "90", "label": "Really enjoyed this" },
+          { "id": "95", "label": "Amazing speaker" },
+          { "id": "100", "label": "A new Devoxx Rock Star is born" },
+          { "id": "105", "label": "Venkat in the making" }
+        ]
+      },
+      ...
+    },
+    ...
+```
+
+This feature allows to configure **bingo rating** on your event.  
+Bingo shows a listing of pre-defined choices used to qualify the talk (multiple choices can be selected by attendees).  
+
+`isPublic` flag tells if bingo feedbacks will be public or not (by default, it won't).  
+
+<img width="300" alt="bingo_multi_choices" src="https://github.com/voxxrin/voxxrin3/assets/603815/0f2bb39e-29c8-48a0-9cd4-ecda5d0b5ea2">
+
+
 ### /features/ratings/free-text
+
+```
+  "features": {
+    ...
+    "ratings": {
+      ...
+      "free-text": {
+        "enabled": false,
+        "maxLength": 400
+      },
+      ...
+    },
+    ...
+```
+
+Allows to enable free-text comments for a talk.  
+
+For moderation issues, only **authenticated users** will be able to submit such free text comments.  
+
+At the moment, this feature **is not implemented** (yet).  
+
+
+_TODO: Add screenshot once feature will be implemented_
+
+
 ### /features/ratings/custom-scale
+
+```
+  "features": {
+    ...
+    "ratings": {
+      ...
+      "custom-scale": {
+        "enabled": false,
+        "choices": [
+          { "id": "happy", "icon": "happy" },
+          { "id": "sad", "icon": "sad" }
+        ]
+      },
+      ...
+    },
+    ...
+```
+
+Allows to configure custom rating scale, which is icon-based.  
+This kind of rating is less interesting than regular `scale` (linear scaling) as we won't be able to calculate average scores based on it.  
+
+<img width="300" alt="custom_scale_example" src="https://github.com/voxxrin/voxxrin3/assets/603815/e8428ac6-b2cd-4752-b486-5e89538c6c00">
+
 
 ## Event global theme customization
 
