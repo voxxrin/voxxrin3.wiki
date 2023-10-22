@@ -708,7 +708,9 @@ This feature allows to configure **linear rating** on your event, allowing to ra
 This feature allows to configure **bingo rating** on your event.  
 Bingo shows a listing of pre-defined choices used to qualify the talk (multiple choices can be selected by attendees).  
 
-`isPublic` flag tells if bingo feedbacks will be public or not (by default, it won't).  
+`isPublic` flag tells if bingo feedbacks will be public or not (by default, it won't). Public bingo means that other attendees' ratings are visible, while Private bingo means only speaker will see attendees' ratings.  
+
+_Currently, public bingo are not implemented (yet).  _
 
 <img width="300" alt="bingo_multi_choices" src="https://github.com/voxxrin/voxxrin3/assets/603815/0f2bb39e-29c8-48a0-9cd4-ecda5d0b5ea2">
 
