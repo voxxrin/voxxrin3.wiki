@@ -612,6 +612,24 @@ Note that when you have a **single [/supportedTalkLanguages](#supportedtalklangu
 
 ### /features/topRatedTalks
 
+```
+  "features": {
+    **
+    "topRatedTalks": {
+      "minimumNumberOfRatingsToBeConsidered": 10,
+      "minimumAverageScoreToBeConsidered": 3,
+      "numberOfDailyTopTalksConsidered": 10
+    },
+    **
+  },
+```
+
+This flag allows to define how top rated talks will be considered on your event:  
+- Talk with less than `features/minimumNumberOfRatingsToBeConsidered` ratings will be ignored in top rated talks listing
+- Talk with average score lower than `features/minimumAverageScoreToBeConsidered` will be ignored in top rated talks listing
+- Only `features/numberOfDailyTopTalksConsidered` daily talks will be considered
+
+
 ## /features/ratings/* [*]
 
 This section allows to configure Feedbacks ratings in Voxxrin.  
