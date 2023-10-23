@@ -768,6 +768,8 @@ This kind of rating is less interesting than regular `scale` (linear scaling) as
 
 ## Event global theme customization
 
+This section allows to customize the graphical ambience of your event.  
+
 ### /logoUrl [*]
 ### /backgroundUrl [*]
 ### /theming/colors [*]
