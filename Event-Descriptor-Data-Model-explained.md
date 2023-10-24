@@ -846,9 +846,93 @@ Tertiary color will be used more rarely:
 <img width="300" alt="Tertiary_on_feedback_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/23e3cb6d-3074-4bf8-b91a-2f41ee161e05">
 
 
-## Event Schedule configuration & theming
+## Event Schedule master data & theming
+
+This section allows to configure Schedule master data & theming.
 
 ### /supportedTalkLanguages [*]
+
+```
+  ...
+  "supportedTalkLanguages": [
+    { "id": "en", "themeColor": "#165CE3", "label": "EN" }
+  ],
+  ...
+```
+
+List of supported talk language on the event, and potential color attached to these languages.  
+
+<img width="300" alt="Language_color_used" src="https://github.com/voxxrin/voxxrin3/assets/603815/3c5b783c-d9f2-44cb-8acb-5b35080dbc4e">
+
 ### /rooms [*]
+
+```
+  ...
+  "rooms": [
+    { "id": "1160", "title": "Room 4" },
+    { "id": "1159", "title": "Room 5" },
+    { "id": "1158", "title": "Room 6" },
+    { "id": "1156", "title": "Room 8" },
+    { "id": "1155", "title": "Room 9" },
+    { "id": "1157", "title": "Room 7" },
+    { "id": "1151", "title": "BOF 1"  },
+    { "id": "1152", "title": "BOF 2"  },
+    { "id": "1161", "title": "Room 3" },
+    { "id": "1154", "title": "Room 10"}
+  ],
+  ...
+```
+
+List of rooms alongside their (displayed) label.  
+Note that no color is assigned to rooms as we don't need it.
+
+<img width="300" alt="Rooms" src="https://github.com/voxxrin/voxxrin3/assets/603815/60a26d35-0b20-4870-a4e1-661e7812b8f0">
+
 ### /talkTracks [*]
+
+```
+  ...
+  "talkTracks": [
+    { "id": "1251", "themeColor": "#AFA003", "title": "Architecture" },
+    { "id": "1252", "themeColor": "#1246B0", "title": "Data & AI" },
+    { "id": "1254", "themeColor": "#BF5C57", "title": "Build & Deploy" },
+    { "id": "1701", "themeColor": "#7B4A4A", "title": "Development Practices" },
+    { "id": "2754", "themeColor": "#C30000", "title": "Java" },
+    { "id": "2758", "themeColor": "#4D9E5E", "title": "Mind the Geek" },
+    { "id": "2760", "themeColor": "#B076BA", "title": "UI & UX" },
+    { "id": "1256", "themeColor": "#6441CA", "title": "Server Side Java" },
+    { "id": "1255", "themeColor": "#147D73", "title": "Security" },
+    { "id": "1253", "themeColor": "#9F0E3A", "title": "People & Culture" }
+  ],
+  ...
+```
+
+List of supported talk tracks on the event, and colors attached to these tracks.  
+Please try to use dedicated colors for each track.  
+
+<img width="300" alt="Talk_tracks" src="https://github.com/voxxrin/voxxrin3/assets/603815/9836c01c-194b-4260-b029-0ab4b28e7776">
+
 ### /talkFormats [*]
+
+```
+  ...
+  "talkFormats": [
+    { "id": "951", "title": "Conference", "duration": "PT50m", "themeColor": "#165CE3" },
+    { "id": "959", "title": "Deep Dive", "duration": "PT180m", "themeColor": "#165CE3" },
+    { "id": "968", "title": "Hands-on Lab", "duration": "PT180m", "themeColor": "#EA7872" },
+    { "id": "957", "title": "Tools-in-Action", "duration": "PT30m", "themeColor": "#935A59" },
+    { "id": "984", "title": "Hands-on Lab", "duration": "PT120m", "themeColor": "#3EDDEF" },
+    { "id": "954", "title": "BOF", "duration": "PT60m", "themeColor": "#69BE72" },
+    { "id": "68051", "title": "Keynote", "duration": "PT45m", "themeColor": "#165CE3" },
+    { "id": "955", "title": "Keynote", "duration": "PT20m", "themeColor": "#EA7872" },
+    { "id": "1005", "title": "Lunch talk", "duration": "PT45m", "themeColor": "#3EDDEF" },
+    { "id": "956", "title": "Closing keynote", "duration": "PT45m", "themeColor": "#3EDDEF" }
+  ]
+  ...
+```
+
+List of supported talk formats on the event, and potential color attached to these formats.  
+
+If you have similar formats (like, `Keynote` with different durations in example above), please use similar colors for these.  
+
+<img width="300" alt="Talk_formats" src="https://github.com/voxxrin/voxxrin3/assets/603815/b49b0949-de0e-425b-b304-cce40146ae97">
