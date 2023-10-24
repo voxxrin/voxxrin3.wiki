@@ -771,8 +771,80 @@ This kind of rating is less interesting than regular `scale` (linear scaling) as
 This section allows to customize the graphical ambience of your event.  
 
 ### /logoUrl [*]
+
+```
+  ...
+  "logoUrl": "https://devoxx.be/wp-content/uploads/2019/05/DEVOXX-Name-Only-TransparentBackground.png",
+  ...
+```
+
+Logo representing your event.  
+Please, if you use some kind of transparency, use a logo having a good contrast with [/theming/colors/primaryHex and /theming/colors/primaryContrastHex](#themingcolors-).  
+
+<img width="300" alt="Logo_on_event_list" src="https://github.com/voxxrin/voxxrin3/assets/603815/05983a46-5732-4d61-b172-b86482315b0c">
+
+<img width="300" alt="Logo_on_infos_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/7d7bedc8-4cff-47d8-9a5c-d87f714a945e">
+
+<img width="300" alt="Logo_on_talk_feedbacks_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/4222e209-e980-4458-b194-e0de8dfd8088">
+
+
 ### /backgroundUrl [*]
+
+```
+  ...
+  "backgroundUrl": "https://devoxx.be/wp-content/uploads/2023/06/time-min.jpg",
+  ...
+```
+
+Background used to capture the atmosphere of your event.  
+
+This background is used at different places in the app.  
+
+<img width="300" alt="Background_on_pinned_event" src="https://github.com/voxxrin/voxxrin3/assets/603815/1282206f-7eed-4c63-969c-5d159a5b449e">
+
+
+<img width="300" alt="Background_on_event_header" src="https://github.com/voxxrin/voxxrin3/assets/603815/28c40b1a-986f-41a7-907d-a1f07f7bee36">
+
+<img width="300" alt="Background_url_on_My_talks_with_feedbacks" src="https://github.com/voxxrin/voxxrin3/assets/603815/ea4a7569-0fec-4a81-8d47-4d66314e2e7f">
+
 ### /theming/colors [*]
+
+```
+  ...
+  "theming": {
+    "colors": {
+      "primaryHex": "#F78125",
+      "primaryContrastHex": "#FFFFFF",
+      "secondaryHex": "#3880FF",
+      "secondaryContrastHex": "#FFFFFF",
+      "tertiaryHex": "#202020",
+      "tertiaryContrastHex": "#FFFFFF"
+    }
+  },
+  ...
+```
+
+This theming colors allows to configure the global atmosphere of your event in Voxxrin.  
+
+Please, try to pick 3 different colors for the primary / secondary / tertiary, and avoid picking white colors here also.  
+
+
+Primary color will be used at various different places, including most of the icons:  
+
+<img width="300" alt="Primary_on_schedule_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/1f91e5bc-33b9-4a43-a0cb-c538061a4378">
+
+
+Secondary color will be used as some place, mainly used on Feedbacks:
+
+<img width="300" alt="Secondary_color_on_schedule_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/6b0dee79-0489-4ba0-b87c-ca5bc8b8fc62">
+
+
+Tertiary color will be used more rarely:
+
+<img width="300" alt="Tertiary_color_on_schedule_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/7c0ca066-08c7-42ea-9973-0c85c577b60c">
+
+<img width="300" alt="Tertiary_on_feedback_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/23e3cb6d-3074-4bf8-b91a-2f41ee161e05">
+
 
 ## Event Schedule configuration & theming
 
