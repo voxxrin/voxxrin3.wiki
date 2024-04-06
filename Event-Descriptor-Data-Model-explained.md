@@ -137,6 +137,7 @@ The purpose of this page is to **exhaustively** list and explain all the propert
     "remindMeOnceVideosAreAvailableEnabled": false,
     "showInfosTab": true,
     "hideLanguages": [],
+    "showRoomCapacityIndicator:": false,
     "ratings": {
       "scale": {
         "enabled": true,
@@ -589,6 +590,32 @@ This screen shows various information about the event (venue infos, sponsors, so
 
 
 <img width="300" alt="Infos_tab" src="https://github.com/voxxrin/voxxrin3/assets/603815/2575c0a3-5dca-4e2b-b6ba-cca1f4a7b41b">
+
+
+### /features/showRoomCapacityIndicator
+
+```
+  "features": {
+    ...
+    "showRoomCapacityIndicator": true,
+    ...
+  }
+```
+
+Allows to show Room Capacity indicator on top of incoming talks.  
+
+<img width="300" alt="Room_Capacity_indicator" src="https://github.com/voxxrin/voxxrin3/assets/603815/ddd391b9-1593-4688-8eab-b7690240e37f">
+
+<img width="300" alt="Cursor_and_Voxxrin" src="https://github.com/voxxrin/voxxrin3/assets/603815/5eb2a7a3-794f-47f8-9213-439ccb33ce6c">
+
+This info is only displayed **on the next talk** (depending on the running time) for each room where the info has been brought up.  
+
+It is displayed until **a time cut-off of 85% of the talk duration**.  
+
+If I take the above example of keynotes lasting from 9h to 9h25, then at 9h21 (85%) the indicator will disappear from keynote talks. Any Room Capacity indication raised by event room managers **after 9h21** will then **concern room's next talk**.  
+
+As long as no information is received from event room managers (after 9.21am), **no indicator is displayed** for the talk concerned.  
+
 
 
 ### /features/hideLanguages [*]
