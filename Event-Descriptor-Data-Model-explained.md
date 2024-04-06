@@ -616,6 +616,7 @@ If I take the above example of keynotes lasting from 9h to 9h25, then at 9h21 (8
 
 As long as no information is received from event room managers (after 9.21am), **no indicator is displayed** for the talk concerned.  
 
+Some **Endpoint APIs** allow conference organizers to call Voxxrin in order to **share room capacity indications**, which is then reflected in realtime on the mobile app.
 
 
 ### /features/hideLanguages [*]
