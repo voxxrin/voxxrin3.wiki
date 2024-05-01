@@ -185,6 +185,12 @@ The purpose of this page is to **exhaustively** list and explain all the propert
       "minimumNumberOfRatingsToBeConsidered": 10,
       "minimumAverageScoreToBeConsidered": 3,
       "numberOfDailyTopTalksConsidered": 10
+    },
+    "recording" {
+      "platform": "youtube",
+      "youtubeHandle": "DevoxxForever",
+      "ignoreVideosPublishedAfter": "2023-10-10",
+      "notRecordedFormatIds": ["954", "968", "984"]
     }
   },
   "logoUrl": "https://devoxx.be/wp-content/uploads/2019/05/DEVOXX-Name-Only-TransparentBackground.png",
@@ -792,6 +798,38 @@ Allows to configure custom rating scale, which is icon-based.
 This kind of rating is less interesting than regular `scale` (linear scaling) as we won't be able to calculate average scores based on it.  
 
 <img width="300" alt="custom_scale_example" src="https://github.com/voxxrin/voxxrin3/assets/603815/e8428ac6-b2cd-4752-b486-5e89538c6c00">
+
+
+### /features/recording
+
+```
+  "features": {
+    ...
+    "recording" {
+      "platform": "youtube",
+      "youtubeHandle": "DevoxxForever",
+      "ignoreVideosPublishedAfter": "2023-10-10",
+      // "recordedFormatIds": [....],
+      "notRecordedFormatIds": ["954", "968", "984"]
+      // "recordedRoomIds": [....],
+      // "notRecordedRoomIds": [....],
+      "excludeTitleWordsFromMatching": ["Devoxx", "Belgium", "2023"]
+    }
+    ...
+  },
+```
+
+These nodes are used to configure recording crawler, the aim of which is to link each talk to its recording (when one has been made) on a video platform such as Toutube.  
+
+The crawler is going to look at video titles in a recording platform, and will try to guess which talk is best matching the recording, based on the talk's context (talk title, speaker names, format duration, etc.).  
+
+**platform (*)**: Currently, only `youtube` is supported, but we might think about implementing some other crawlers in the future.  
+**youtubeHandle (*)**: Should be set only if `platform=youtube`. This corresponds to the Youtube handle hosting every records from your event.  
+**ignoreVideosPublishedAfter**: For crawling performance reasons, you can set a maximum date after which every published videos will be ignored. Please, note that any video published _before_ first day of the event will de facto be ignored (for same performance reasons).  
+**recordedFormatIds / notRecordedFormatIds**: List of format ids from which the crawler will / will not try to find any recordings in the target platform.
+**recordedRoomIds / notRecordedRoomIds**: Same than `recordedFormatIds / notRecordedFormatIds`, but with room ids.  
+**excludeTitleWordsFromMatching**: List of words that will be removed from Youtube video title and/or talk title when trying to match talk and video titles. The crawler is based on [`string-similarity-js`](https://github.com/stephenjjbrown/string-similarity-js) library for the matching strategy. It means that if, for instance, we append something like `Voxxed Days Thessaloniki 2023` on every youtube videos, and given that these words will not be present in talk titles, it will make useless noise in the title matching score. That's why we want to remove such repeating words if there are some on your videos.  
+
 
 
 ## Event global theme customization
