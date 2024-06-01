@@ -118,4 +118,6 @@ https://github.com/voxxrin/voxxrin3/assets/603815/04dc4f88-3809-48c7-9149-a6a6ee
 <details> 
 <summary>TO BE IMPLEMENTED</summary>
 In order to share slides, transcripts, repository, recordings, with the attendees (these materials will then be downloadable from the talk's detail screen.
+
+Note that a post-conferences Youtube Channel crawler already exists in order to automatically link a Youtube video with the talk so that it can **automatically** be embedded on talk Details screen, see this [event descriptor configuration](https://github.com/voxxrin/voxxrin3/wiki/Event-Descriptor-Data-Model-explained#featuresrecording).
 </details>
