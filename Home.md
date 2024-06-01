@@ -5,7 +5,7 @@ Welcome to the Voxxrin v3 wiki !
 
 [Event Descriptor Data Model (for Organizers)](https://github.com/voxxrin/voxxrin3/wiki/Event-Descriptor-Data-Model-explained)
 
-Supported generic crawlers:
+Supported crawlers:
 - cfp.dev Devoxx/Voxxed CFP
 - (old) Devoxx (Scala-based) CFP
 - Openplanner (which already integrates with conference-hall.io CFPs)
