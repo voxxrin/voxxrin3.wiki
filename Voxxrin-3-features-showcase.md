@@ -66,6 +66,17 @@ Lastly, when you're rating a talk, you will be given the possibility to mark eve
 _Video to be created because there was some bugs at the moment the screen capture has been created._
 </span>
 
+### Showing realtime room capacity
+
+When enabled, you can show a realtime indicator on top of every upcoming talks, telling your attendees when room is going to be packed.  
+This is a particularly useful feature for events with a big venue and a lot of parallel tracks, and where having your attendees to walk through the whole venue to finally discover the room is totally packed can be very deceptive.  
+
+Warning: this feature requires some minimal organization in order to have people in the rooms to regularly send room capacity indicator to Voxxrin.  
+
+![image](https://github.com/voxxrin/voxxrin3/assets/603815/c0fb0d99-be1f-46e1-ba37-96578ca31120)
+![image](https://github.com/voxxrin/voxxrin3/assets/603815/4a2feb24-78db-49a4-845e-58861dca2f0a)
+
+
 ### App can be white-labelled for particular conference families (example: Devoxx)
 
 White label apps have special configurations :
@@ -101,7 +112,7 @@ Currently, the light/dark theme is not congifurable (theme will be picked based 
 </details>
 
 
-## As a feedbacks viewer (speaker)
+## As a talk contributor (speaker)
 
 ### You can look at your talks' feedbacks
 
