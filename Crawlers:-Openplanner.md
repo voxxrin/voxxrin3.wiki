@@ -8,4 +8,4 @@ It is able to generate a JSON configuration file with all scheduling information
 
 An example can be found [here](https://gist.github.com/fcamblor/64ad7b14d77cc0c85bb4d60a6913a022) for Sunny Tech 2024.
 
-TODO: explain fields by referencing entries in Conference Descriptor model.
+TODO: explain fields by referencing entries in [Conference Descriptor model](https://github.com/voxxrin/voxxrin3/wiki/Event-Descriptor-Data-Model-explained).
