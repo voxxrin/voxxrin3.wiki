@@ -834,6 +834,49 @@ The crawler is going to look at video titles in a recording platform, and will t
 **excludeTitleWordsFromMatching**: List of words that will be removed from Youtube video title and/or talk title when trying to match talk and video titles. The crawler is based on [`string-similarity-js`](https://github.com/stephenjjbrown/string-similarity-js) library for the matching strategy. It means that if, for instance, we append something like `Voxxed Days Thessaloniki 2023` on every youtube videos, and given that these words will not be present in talk titles, it will make useless noise in the title matching score. That's why we want to remove such repeating words if there are some on your videos.  
 
 
+## Various Formatting options
+
+This section allows to customize some formattings used for your event.
+
+### /formattings/talkFormatTitle
+
+```
+  ...
+  "formattings": {
+    ...
+    "talkFormatTitle": "with-duration",
+    ...
+  },
+  ...
+```
+
+Tells if talk format should have its duration appended in its title (or not).  
+Valid values: `with-duration` (default), `without-duration`.  
+This can be useful if, for some reasons, API providing talk formats already includes the format duration in its title (it's the case, for instance, in openplanner crawler).
+
+This will impact talk formats breakdown in various places in the app :  
+
+<img width="300" alt="Talk_format_without_duration" src="https://github.com/user-attachments/assets/8ecf5dc4-65c8-43cc-9571-3b72902bcc94">
+<img width="300" alt="talk_format_with_duration" src="https://github.com/user-attachments/assets/fb008648-c7f0-4375-a921-172505a7ed2a">
+
+### /formattings/parseMarkdownOn
+
+```
+  ...
+  "formattings": {
+    ...
+    "parseMarkdownOn": ["speaker-bio", "talk-summary"],
+    ...
+  },
+  ...
+```
+
+Tells Voxxrin parser that a Markdown -> HTML extra step will need to be performed during crawling of your event, so that some data are nicely displayed on the mobile app.  
+Valid values: `speaker-bio`, `talk-summary` (by default, **none of them are enabled**).  
+
+<img width="300" alt="without_markdown" src="https://github.com/user-attachments/assets/93111d7b-0fea-47e1-ad0b-92a608cadf67">
+<img width="300" alt="markdown_activated" src="https://github.com/user-attachments/assets/c19f9c65-0b0a-459d-b2e5-e8a4d6cecdcc">
+
 
 ## Event global theme customization
 
