@@ -438,7 +438,8 @@ Most of information in this section is linked to the Event's Infos tab.
 
 List of plans for your events, showing your rooms, sponsors, and venue.
 
-TODO: Screenshots to be added (_once implemented_)
+<img width="300" alt="Floor Plans" src="https://github.com/user-attachments/assets/138fca43-80df-4eb9-af6c-1da5273c3d3d">
+
 
 ### /infos/socialMedias
 
