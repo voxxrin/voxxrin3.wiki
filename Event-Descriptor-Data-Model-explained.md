@@ -611,6 +611,8 @@ This screen shows various information about the event (venue infos, sponsors, so
 
 Allows to show Room Capacity indicator on top of incoming talks.  
 
+⚠️ Please, don't enable this feature if you're not able to call API endpoint to update room capacity in realtime (for instance, thanks to helpers in the rooms) all over the conference days, as the indicator is taking some space in the UI and could be seen as useless if no real feedback is provided.  
+
 <img width="300" alt="Room_Capacity_indicator" src="https://github.com/voxxrin/voxxrin3/assets/603815/ddd391b9-1593-4688-8eab-b7690240e37f">
 
 <img width="300" alt="Cursor_and_Voxxrin" src="https://github.com/voxxrin/voxxrin3/assets/603815/5eb2a7a3-794f-47f8-9213-439ccb33ce6c">
