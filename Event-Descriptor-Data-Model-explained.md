@@ -822,7 +822,7 @@ This kind of rating is less interesting than regular `scale` (linear scaling) as
   },
 ```
 
-These nodes are used to configure recording crawler, the aim of which is to link each talk to its recording (when one has been made) on a video platform such as Toutube.  
+These nodes are used to configure recording crawler, aiming at linking each talk to its recording (when one has been made) on a video platform such as Youtube.  
 
 <img width="300" alt="Recording_on_talk_details" src="https://github.com/voxxrin/voxxrin3/assets/603815/23ffb629-ddf5-43e1-9bac-9d24908831cd">
 
