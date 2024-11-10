@@ -70,6 +70,10 @@ curl --request POST \
 - [path] `baseUrl*`, `spaceToken*`, `eventId*`: see Pre-requisites section
 - [query] `secretToken*`: see Pre-requisites section
 
+**Important Note**: this endpoint **is ETag-friendly**. It means that:
+- It will return an `etag` response header when calling it
+- You can pass this `etag` response header to your next request's `If-None-Match` request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+
 **Allowed token types**:
 - `eventOrganizer`: for event organizers
 - `familyOrganizer`: for event family organizers
@@ -116,6 +120,10 @@ curl --request GET \
 - [path] `baseUrl*`, `spaceToken*`, `eventId*`: see Pre-requisites section
 - [query] `secretToken*`: see Pre-requisites section
 
+**Important Note**: this endpoint **is ETag-friendly**. It means that:
+- It will return an `etag` response header when calling it
+- You can pass this `etag` response header to your next request's `If-None-Match` request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+
 **Allowed token types**:
 - `eventOrganizer`: for event organizers
 - `familyOrganizer`: for event family organizers
@@ -157,6 +165,10 @@ Reminder: Top talks constraints are customizable [at the conference descriptor l
 **Params**:
 - [path] `baseUrl*`, `spaceToken*`, `eventId*`: see Pre-requisites section
 - [query] `secretToken*`: see Pre-requisites section
+
+**Important Note**: this endpoint **is ETag-friendly**. It means that:
+- It will return an `etag` response header when calling it
+- You can pass this `etag` response header to your next request's `If-None-Match` request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
 
 **Allowed token types**:
 - `eventOrganizer`: for event organizers
@@ -224,6 +236,10 @@ curl --request GET \
 - [query] `secretToken*`: see Pre-requisites section
 - [query] `updatedSinceISODatetime` (_facultative_): shows only feedbacks provided **after** this ISO-8601 datetime. When this query param is not provided, every feedbacks will be returned.
 
+**Important Note**: this endpoint **is ETag-friendly**. It means that:
+- It will return an `etag` response header when calling it
+- You can pass this `etag` response header to your next request's `If-None-Match` request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+
 **Allowed token types**:
 - `eventOrganizer`: for event organizers
 - `familyOrganizer`: for event family organizers
@@ -287,6 +303,10 @@ This should also allow speakers to edit some part of their talks like, providing
 - [path] `baseUrl*`, `spaceToken*`, `eventId*`: see Pre-requisites section
 - [query] `secretToken*`: see Pre-requisites section
 - [query] `voxxrinFrontendBaseUrl*`: the Voxxrin frontend base url (like, `https://app-demo.voxxr.in`). This is particularly useful for white-labelled Voxxrin instances, so that your speakers keep using the same white-labelled Voxxrin instance than your attendees'
+
+**Important Note**: this endpoint **is ETag-friendly**. It means that:
+- It will return an `etag` response header when calling it
+- You can pass this `etag` response header to your next request's `If-None-Match` request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
 
 **Allowed token types**:
 - `eventOrganizer`: for event organizers
@@ -573,7 +593,3 @@ curl --request POST \
 ```
 </details>
 </details>
-
-
-
-TODO: add a small paragraph on ETag-friendly endpoints to talk about ETag support
