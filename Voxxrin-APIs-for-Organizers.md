@@ -177,7 +177,7 @@ curl --request GET \
 {
   "dailyTopTalks": [
     {
-      "date": "2024-01-04",
+      "date": "2025-01-02",
       "dayId": "thursday",
       "topTalks": [
         {
@@ -191,8 +191,8 @@ curl --request GET \
               "photoUrl": ""
             }
           ],
-          "start": "2024-01-04T11:30:00Z",
-          "end": "2024-01-04T12:15:00Z",
+          "start": "2025-01-02T11:30:00Z",
+          "end": "2025-01-02T12:15:00Z",
           "format": "Conference",
           "language": "en",
           "room": "Room A",
@@ -231,7 +231,7 @@ curl --request GET \
 **Dummy call sample**:
 ```
 curl --request GET \
-  --url 'https://api-demo.voxxr.in/api/events/myEvt24/talks/talk1/feedbacks?token=eventOrganizer%3AmyEvt24%3A1234567-89ab-cdef-1234567890ab&updatedSince=2024-04-26T09:10:35Z'
+  --url 'https://api-demo.voxxr.in/api/events/myEvt24/talks/talk1/feedbacks?token=eventOrganizer%3AmyEvt24%3A1234567-89ab-cdef-1234567890ab&updatedSince=2025-01-02T09:10:35Z'
 ```
 
 <details>
@@ -258,11 +258,11 @@ curl --request GET \
             }
           ]
         },
-        "lastUpdatedOn": "2024-04-26T10:06:56.523Z",
+        "lastUpdatedOn": "2025-01-02T10:06:56.523Z",
         "comment": null,
         "attendeePublicToken": "eec471c6-7384-4037-b7ed-91184452d7f8",
         "talkId": "talk1",
-        "createdOn": "2024-04-26T10:06:55.623Z"
+        "createdOn": "2025-01-02T10:06:55.623Z"
       }
     ]
   }
@@ -273,7 +273,7 @@ curl --request GET \
 
 ## Get event's per-talk editor secret URLs
 
-This endpoint allows conference organizer to share private URLs with their speakers so that they are able to see feedbacks on their talks in realtime.  
+This endpoint allows conference organizer to share private URLs with their speakers so that [they are able to see feedbacks on their talks in realtime](https://github.com/voxxrin/voxxrin3/wiki/Voxxrin-3-features-showcase#as-a-talk-contributor-speaker).  
 This should also allow speakers to edit some part of their talks like, providing assets (such as slides URLs, or github repository) or updating some parts of their speaker profile (like, social media platforms).  
 
 **URIs**:
@@ -327,23 +327,252 @@ curl --request GET \
 </details>
 
 ## Refresh talk recording assets (from Youtube)
-_To be completed_
 
-POST ${space.pathPrefix}/events/:eventId/refreshRecordingAssetsRequest?dryRun=true
-Allowed only for eventOrganizer|familyOrganizer
+Allows to crawl Video Platforms (like Youtube) based on [what is configured at your Conference Descriptor level](https://github.com/voxxrin/voxxrin3/wiki/Event-Descriptor-Data-Model-explained#featuresrecording), in order to try to match videos (based on their title) with your event's talks.
+
+**URIs**:
+- Public events: `POST {{baseUrl}}/api/events/{{eventId}}/refreshRecordingAssetsRequest?token={{secretToken}}`
+- Private events: `POST {{baseUrl}}/api/spaces/{{spaceToken}}/events/{{eventId}}/refreshRecordingAssetsRequest?token={{secretToken}}`
+
+<details>
+  <summary>Details</summary>
+
+**Params**:
+- [path] `baseUrl*`, `spaceToken*`, `eventId*`: see Pre-requisites section
+- [query] `secretToken*`: see Pre-requisites section
+
+**Allowed token types**:
+- `eventOrganizer`: for event organizers
+- `familyOrganizer`: for event family organizers
+
+**Dummy call sample**:
+```
+curl --request POST \
+  --url 'https://api-demo.voxxr.in/api/events/myEvt24/refreshRecordingAssetsRequest?token=eventOrganizer%3AmyEvt24%3A1234567-89ab-cdef-1234567890ab'
+```
+
+<details>
+  <summary><strong>Example payload response</strong></summary>
+
+```
+{
+  "summary": {
+    "updates": "1 talk URLs have been updated  (out of 25 matched talks): 42031",
+    "matchings": {
+      "message": "There are 14 talks and 1 videos which didn't matched",
+      "unmatchedElements": [
+        {
+          "type": "Video",
+          "label": "Youtube video title here"
+        },
+        {
+          "type": "Talk",
+          "label": "[talk1] A super talk title here (Speaker name 1)",
+          "format": "Conference"
+        }
+      ]
+    }
+  },
+  "matchedTalks": [
+    {
+      "score": 0.98,
+      "titles": {
+        "talkWithSpeakers": "another super talk - speaker name 2",
+        "video": "another super talk by speaker name 2"
+      },
+      "talk": {
+        "id": "talk2",
+        "title": "Another super talk",
+        "format": {
+          "duration": "PT55m",
+          "id": "1",
+          "title": "Keynote"
+        },
+        "speakers": [
+          {
+            "fullName": "Speaker Name 2"
+          }
+        ]
+      },
+      "video": {
+        "id": "26pc319OsA4",
+        "publishedAt": "2025-01-02T16:09:14Z",
+        "title": "Another super talk by Speaker name 2",
+        "duration": "PT52M"
+      }
+    }
+  ],
+  "unmatchedTalks": [
+    {
+      "talk": {
+        "id": "talk3",
+        "title": "Still another super talk",
+        "format": {
+          "duration": "PT50m",
+          "id": "2",
+          "title": "Conference"
+        },
+        "speakers": [
+          {
+            "fullName": "Speaker name 3"
+          }
+        ]
+      },
+      "highestScoreInvalidVideo": {
+        "bestScore": 0.397,
+        "bestScoreFrom": "titleWithSpeakers",
+        "titleWithSpeakersSimilarityScore": 0.397,
+        "titleOnlySimilarityScore": 0.394,
+        "titles": {
+          "talkWithSpeakers": "still another super talk - speaker name 3",
+          "video": "generate your doc with chatgpt by speaker name 4"
+        },
+        "titleIncludingSpeakerNamesRatio": 0,
+        "video": {
+          "id": "WXXsS6k2qMI",
+          "publishedAt": "2025-01-02T05:01:23Z",
+          "title": "Generate your doc with ChatGPT by Speaker Name 4",
+          "duration": "PT27M57S"
+        }
+      }
+    }
+  ],
+  "unmatchedYoutubeVideos": [
+    {
+      "id": "WXXsS6k2qMI",
+      "publishedAt": "2025-01-02T10:54:54Z",
+      "title": "Generate your doc with ChatGPT by Speaker Name 4",
+      "duration": "PT27M57S"
+    }
+  ]
+}
+```
+</details>
+</details>
 
 ## Update multiple rooms statistics (like: capacity)
-_To be completed_
 
-POST ${space.pathPrefix}/events/:eventId/rooms/stats
-Allowed only for eventOrganizer|familyOrganizer|eventRoomStatsContributor|familyRoomStatsContributor
+This allows to update **multiple rooms'** remaining capacity in realtime, so that [a realtime room capacity indicator is displayed to your attendees](https://github.com/voxxrin/voxxrin3/wiki/Event-Descriptor-Data-Model-explained#featuresshowroomcapacityindicator).
+
+
+**URIs**:
+- Public events: `POST {{baseUrl}}/api/events/{{eventId}}/rooms/stats?token={{secretToken}}`
+- Private events: `POST {{baseUrl}}/api/spaces/{{spaceToken}}/events/{{eventId}}/rooms/stats?token={{secretToken}}`
+
+<details>
+  <summary>Details</summary>
+
+**Params**:
+- [path] `baseUrl*`, `spaceToken*`, `eventId*`: see Pre-requisites section
+- [query] `secretToken*`: see Pre-requisites section
+
+**Allowed token types**:
+- `eventOrganizer`: for event organizers
+- `familyOrganizer`: for event family organizers
+- `eventRoomStatsContributor`: for external systems aimed at only providing room stat indication for a specific event
+- `familyRoomStatsContributor`: for external systems aimed at only providing room stat indication for all events belonging to an event family
+
+**Dummy call sample**:
+```
+curl --request POST \
+  --url 'https://api-demo.voxxr.in/api/events/myEvt24/rooms/stats?token=eventOrganizer%3AmyEvt24%3A1234567-89ab-cdef-1234567890ab' \
+  --header 'content-type: application/json' \
+  --data '{
+  "roomsStats": [{
+    "roomId": "room1",
+    "capacityFillingRatio": 0.5, 
+    "recordedAt": "2025-01-02T06:57:00Z"
+  }, {
+    "roomId": "room2",
+    "capacityFillingRatio": 0.70, 
+    "recordedAt": "2025-01-02T06:57:00Z"    
+  }]
+}'
+```
+
+<details>
+  <summary><strong>Example payload response</strong></summary>
+
+```
+{
+  "roomsStats": {
+    "room1": {
+      "persistedAt": "2025-01-02T06:58:42Z",
+      "capacityFillingRatio": 0.5,
+      "recordedAt": "2025-01-02T06:57:00Z",
+      "roomId": "room1"
+    },
+    "room2": {
+      "persistedAt": "2025-01-02T06:58:42Z",
+      "capacityFillingRatio": 0.7,
+      "recordedAt": "2025-01-02T06:57:00Z",
+      "roomId": "room2"
+    },
+    "room3": {
+      "persistedAt": "2025-01-02T06:55:34Z",
+      "capacityFillingRatio": "unknown",
+      "recordedAt": "2025-01-02T06:43:04Z",
+      "roomId": "room3"
+    }
+  }
+}
+```
+</details>
+</details>
 
 ## Update single room statistics (like: capacity)
-_To be completed_
 
-POST ${space.pathPrefix}/events/:eventId/rooms/:roomId/stats
-Allowed only for eventOrganizer|familyOrganizer|eventRoomStatsContributor|familyRoomStatsContributor
+This allows to update **single room'** remaining capacity in realtime, so that [a realtime room capacity indicator is displayed to your attendees](https://github.com/voxxrin/voxxrin3/wiki/Event-Descriptor-Data-Model-explained#featuresshowroomcapacityindicator).
 
+
+**URIs**:
+- Public events: `POST {{baseUrl}}/api/events/{{eventId}}/rooms/{{roomId}}/stats?token={{secretToken}}`
+- Private events: `POST {{baseUrl}}/api/spaces/{{spaceToken}}/events/{{eventId}}/rooms/{{roomId}}/stats?token={{secretToken}}`
+
+<details>
+  <summary>Details</summary>
+
+**Params**:
+- [path] `baseUrl*`, `spaceToken*`, `eventId*`: see Pre-requisites section
+- [path] `roomId*`: the room id you want to update statistics to
+- [query] `secretToken*`: see Pre-requisites section
+
+**Allowed token types**:
+- `eventOrganizer`: for event organizers
+- `familyOrganizer`: for event family organizers
+- `eventRoomStatsContributor`: for external systems aimed at only providing room stat indication for a specific event
+- `familyRoomStatsContributor`: for external systems aimed at only providing room stat indication for all events belonging to an event family
+
+**Dummy call sample**:
+```
+curl --request POST \
+  --url 'https://api-demo.voxxr.in/api/events/myEvt24/rooms/room1/stats?token=eventOrganizer%3AmyEvt24%3A1234567-89ab-cdef-1234567890ab' \
+  --header 'content-type: application/json' \
+  --data '{
+  "capacityFillingRatio": 0.5, 
+  "recordedAt": "2025-01-02T06:57:00Z"
+}'
+```
+
+<details>
+  <summary><strong>Example payload response</strong></summary>
+
+```
+{
+  "roomsStats": {
+    "roomId": "room1",
+    "recordedAt": "2025-01-02T06:57:00Z",
+    "persistedAt": "2025-01-02T06:58:42Z",
+    "capacityFillingRatio": 0.5,
+    "valid": {
+      "forTalkId": "talk1",
+      "until": "2025-01-02T07:21:15.000Z"
+    }
+  }
+}
+```
+</details>
+</details>
 
 
 
