@@ -36,6 +36,7 @@ curl --request POST \
 
 <details>
   <summary>Example payload response</summary>
+
 ```
 {
   "eventId": "myEvt24",
@@ -73,6 +74,7 @@ curl --request GET \
 
 <details>
   <summary>Example payload response</summary>
+
 ```
 {
   "perTalkStats": [
