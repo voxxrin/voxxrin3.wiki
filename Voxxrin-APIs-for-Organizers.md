@@ -5,7 +5,7 @@ Voxxrin has a number of HTTP APIs used for organizers.
 To call these APIs, you will need to know these important variables:
 - `baseUrl` for the Voxxrin environment you want to target. For instance, for Demo environment one, it will be `https://api-demo.voxxr.in`
 
-- `secretToken` allowing you to call the API. This token will look like: `<tokenType>:<event name>:<uuid v4>` where `tokenType` can be valued with `eventOrganizer|familyOrganizer|eventRoomStatsContributor|familyRoomStatsContributor|eventStats|familyStats` (example: `eventOrganizer:my-super-conference:1234567-89ab-cdef-1234567890ab`).  
+- `secretToken` allowing you to call the API. This token will look like: `<tokenType>:<event or event family name>:<uuid v4>` where `tokenType` can be valued with `eventOrganizer|familyOrganizer|eventRoomStatsContributor|familyRoomStatsContributor|eventStats|familyStats` (example: `eventOrganizer:my-super-conference:1234567-89ab-cdef-1234567890ab`).  
   This `secretToken` **should be shared with you by a Voxxrin Administrator**.
 
 - `eventId` corresponding to the event you want to get/update informations. This is generally a short name and you can guess it by looking at the URL on your Voxxrin instance:
