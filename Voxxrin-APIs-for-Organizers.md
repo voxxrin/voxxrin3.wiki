@@ -72,7 +72,9 @@ curl --request POST \
 
 **Important Note**: this endpoint **is ETag-friendly**. It means that:
 - It will return an `etag` response header when calling it
-- You can pass this `etag` response header to your next request's `If-None-Match` request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+- You can pass this `etag` response header to your next request's `X-If-None-Match` (*) request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+
+_(*) `X-If-None-Match` custom header has to be used instead of standard `If-None-Match` header, because Firebase Hosting (which is used for Voxxrin API endpoints) is currently filtering out `If-Not-Match` header in firebase cloud functions (more about this [on this stackoverflow](https://stackoverflow.com/questions/79175363/if-none-match-header-filtered-upstream-to-my-firebase-function?noredirect=1#comment139615531_79175363))_
 
 **Allowed token types**:
 - `eventOrganizer`: for event organizers
@@ -122,7 +124,9 @@ curl --request GET \
 
 **Important Note**: this endpoint **is ETag-friendly**. It means that:
 - It will return an `etag` response header when calling it
-- You can pass this `etag` response header to your next request's `If-None-Match` request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+- You can pass this `etag` response header to your next request's `X-If-None-Match` (*) request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+
+_(*) `X-If-None-Match` custom header has to be used instead of standard `If-None-Match` header, because Firebase Hosting (which is used for Voxxrin API endpoints) is currently filtering out `If-Not-Match` header in firebase cloud functions (more about this [on this stackoverflow](https://stackoverflow.com/questions/79175363/if-none-match-header-filtered-upstream-to-my-firebase-function?noredirect=1#comment139615531_79175363))_
 
 **Allowed token types**:
 - `eventOrganizer`: for event organizers
@@ -168,7 +172,9 @@ Reminder: Top talks constraints are customizable [at the conference descriptor l
 
 **Important Note**: this endpoint **is ETag-friendly**. It means that:
 - It will return an `etag` response header when calling it
-- You can pass this `etag` response header to your next request's `If-None-Match` request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+- You can pass this `etag` response header to your next request's `X-If-None-Match` (*) request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+
+_(*) `X-If-None-Match` custom header has to be used instead of standard `If-None-Match` header, because Firebase Hosting (which is used for Voxxrin API endpoints) is currently filtering out `If-Not-Match` header in firebase cloud functions (more about this [on this stackoverflow](https://stackoverflow.com/questions/79175363/if-none-match-header-filtered-upstream-to-my-firebase-function?noredirect=1#comment139615531_79175363))_
 
 **Allowed token types**:
 - `eventOrganizer`: for event organizers
@@ -238,7 +244,9 @@ curl --request GET \
 
 **Important Note**: this endpoint **is ETag-friendly**. It means that:
 - It will return an `etag` response header when calling it
-- You can pass this `etag` response header to your next request's `If-None-Match` request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+- You can pass this `etag` response header to your next request's `X-If-None-Match` (*) request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+
+_(*) `X-If-None-Match` custom header has to be used instead of standard `If-None-Match` header, because Firebase Hosting (which is used for Voxxrin API endpoints) is currently filtering out `If-Not-Match` header in firebase cloud functions (more about this [on this stackoverflow](https://stackoverflow.com/questions/79175363/if-none-match-header-filtered-upstream-to-my-firebase-function?noredirect=1#comment139615531_79175363))_
 
 **Allowed token types**:
 - `eventOrganizer`: for event organizers
@@ -306,7 +314,9 @@ This should also allow speakers to edit some part of their talks like, providing
 
 **Important Note**: this endpoint **is ETag-friendly**. It means that:
 - It will return an `etag` response header when calling it
-- You can pass this `etag` response header to your next request's `If-None-Match` request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+- You can pass this `etag` response header to your next request's `X-If-None-Match` (*) request header: if nothing has changed, an empty payload with HTTP status `304 Not Modified` will be returned.
+
+_(*) `X-If-None-Match` custom header has to be used instead of standard `If-None-Match` header, because Firebase Hosting (which is used for Voxxrin API endpoints) is currently filtering out `If-Not-Match` header in firebase cloud functions (more about this [on this stackoverflow](https://stackoverflow.com/questions/79175363/if-none-match-header-filtered-upstream-to-my-firebase-function?noredirect=1#comment139615531_79175363))_
 
 **Allowed token types**:
 - `eventOrganizer`: for event organizers
