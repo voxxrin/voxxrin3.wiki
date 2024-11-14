@@ -306,7 +306,9 @@ This title is used on the header of the schedule, or to group your talks per eve
 
 CSS Background used in Event's header.  
 Should match CSS' [`background` property specification](https://developer.mozilla.org/en-US/docs/Web/CSS/background).  
-Defaulted to `linear-gradient(0deg, rgba(var(--voxxrin-event-theme-colors-primary-rgb), 0.4802) 0%, rgba(var(--voxxrin-event-theme-colors-primary-rgb), 0.98) 52.84%)`.  
+
+Defaulted to `linear-gradient(0deg, rgba(var(--voxxrin-event-theme-colors-primary-rgb), 0.4802) 0%, rgba(var(--voxxrin-event-theme-colors-primary-rgb), 0.98) 52.84%)`  
+_where `--voxxrin-event-theme-colors-primary-rgb` corresponds to `theming.primaryHex` color._  
 
 <img width="300" alt="Event_heading_background" src="https://github.com/user-attachments/assets/ce813de6-04e7-4089-83f1-642292e01d39">
 
