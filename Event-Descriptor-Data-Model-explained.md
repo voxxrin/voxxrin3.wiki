@@ -297,6 +297,20 @@ This title is used on the header of the schedule, or to group your talks per eve
 <img width="300" alt="Event headingTitle example on event selector screen" src="https://github.com/voxxrin/voxxrin3/assets/603815/06ba1039-2463-4179-8d8d-c8da03fcfcf2">
 <img width="300" alt="Event headingTitle example on talks with feedbacks screen" src="https://github.com/voxxrin/voxxrin3/assets/603815/114f832b-650b-4eae-9bca-36191531c9cf">
 
+
+### /headingBackground
+
+```
+  "headingBackground": "transparent",
+```
+
+CSS Background used in Event's header.  
+Should match CSS' [`background` property specification](https://developer.mozilla.org/en-US/docs/Web/CSS/background).  
+Defaulted to `linear-gradient(0deg, rgba(var(<theming.primaryHex>), 0.4802) 0%, rgba(var(<theming.primaryHex>), 0.98) 52.84%)`.  
+
+<img width="300" alt="Event_heading_background" src="https://github.com/user-attachments/assets/ce813de6-04e7-4089-83f1-642292e01d39">
+
+
 ### /description
 
 ```
