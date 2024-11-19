@@ -788,6 +788,8 @@ Allows to enable free-text comments for a talk.
 
 For moderation issues, only **authenticated users** will be able to submit such free text comments.  
 
+Those Free text comments should be automatically moderated based on LLM moderation (see this [OpenAI dedicated endpoint](https://platform.openai.com/docs/guides/moderation)).  
+
 At the moment, this feature **is not implemented** (yet).  
 
 
