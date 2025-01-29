@@ -337,6 +337,7 @@ curl --request GET \
     "eventId": "myEvt24",
     "secretToken": "bd575ec5-3c7e-43fe-82db-5fcb5dd16a39",
     "talkId": "talk1",
+    "talkTitle": "Talk 1 title here",
     "speakersFullNames": [
       "John Doe"
     ],
@@ -346,6 +347,7 @@ curl --request GET \
     "eventId": "myEvt24",
     "secretToken": "9dcec52f-a962-46e4-8a32-0fc1ae2d75f1",
     "talkId": "talk2",
+    "talkTitle": "Talk 2 title here",
     "speakersFullNames": [
       "Jane Doe"
     ],
