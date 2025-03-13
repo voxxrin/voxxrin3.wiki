@@ -298,21 +298,6 @@ This title is used on the header of the schedule, or to group your talks per eve
 <img width="300" alt="Event headingTitle example on talks with feedbacks screen" src="https://github.com/voxxrin/voxxrin3/assets/603815/114f832b-650b-4eae-9bca-36191531c9cf">
 
 
-### /headingBackground
-
-```
-  "headingBackground": "transparent",
-```
-
-CSS Background used in Event's header.  
-Should match CSS' [`background` property specification](https://developer.mozilla.org/en-US/docs/Web/CSS/background).  
-
-Defaulted to `linear-gradient(0deg, rgba(var(--voxxrin-event-theme-colors-primary-rgb), 0.4802) 0%, rgba(var(--voxxrin-event-theme-colors-primary-rgb), 0.98) 52.84%)`  
-_where `--voxxrin-event-theme-colors-primary-rgb` corresponds to `theming.primaryHex` color._  
-
-<img width="300" alt="Event_heading_background" src="https://github.com/user-attachments/assets/ce813de6-04e7-4089-83f1-642292e01d39">
-
-
 ### /description
 
 ```
@@ -919,6 +904,20 @@ Please, if you use some kind of transparency, use a logo having a good contrast 
 <img width="300" alt="Logo_on_infos_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/7d7bedc8-4cff-47d8-9a5c-d87f714a945e">
 
 <img width="300" alt="Logo_on_talk_feedbacks_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/4222e209-e980-4458-b194-e0de8dfd8088">
+
+### /headingBackground
+
+```
+  "headingBackground": "transparent",
+```
+
+CSS Background used in Event's header.  
+Should match CSS' [`background` property specification](https://developer.mozilla.org/en-US/docs/Web/CSS/background).  
+
+Defaulted to `linear-gradient(0deg, rgba(var(--voxxrin-event-theme-colors-primary-rgb), 0.4802) 0%, rgba(var(--voxxrin-event-theme-colors-primary-rgb), 0.98) 52.84%)`  
+_where `--voxxrin-event-theme-colors-primary-rgb` corresponds to `theming.primaryHex` color._  
+
+<img width="300" alt="Event_heading_background" src="https://github.com/user-attachments/assets/ce813de6-04e7-4089-83f1-642292e01d39">
 
 
 ### /backgroundUrl [*]
