@@ -298,6 +298,18 @@ This title is used on the header of the schedule, or to group your talks per eve
 <img width="300" alt="Event headingTitle example on talks with feedbacks screen" src="https://github.com/voxxrin/voxxrin3/assets/603815/114f832b-650b-4eae-9bca-36191531c9cf">
 
 
+### /headingSubTitle
+
+```
+  "headingTitle": "Devoxx France 2025",
+  "headingSubTitle": "16-18 avril 2025",
+```
+
+Level 2 title displayed on the header of your event.  
+
+<img width="300" alt="Event heading with a sub-title" src="https://github.com/user-attachments/assets/abec7651-19f6-49db-98a5-e5ee68e0a126">
+
+
 ### /description
 
 ```
@@ -920,24 +932,37 @@ _where `--voxxrin-event-theme-colors-primary-rgb` corresponds to `theming.primar
 <img width="300" alt="Event_heading_background" src="https://github.com/user-attachments/assets/ce813de6-04e7-4089-83f1-642292e01d39">
 
 
-### /backgroundUrl [*]
+### /backgroundUrl [*] and /theming/headingSrcSet
 
 ```
   ...
-  "backgroundUrl": "https://devoxx.be/wp-content/uploads/2023/06/time-min.jpg",
+  "backgroundUrl": "https://www.devoxx.fr/wp-content/uploads/2025/03/devoxx_fr_25_voxxrin_500.png",
+  "theming": {
+   ...
+    "headingSrcSet": [
+      {"url": "https://www.devoxx.fr/wp-content/uploads/2025/03/devoxx_fr_25_voxxrin_500.png", "descriptor": "500w" },
+      {"url": "https://www.devoxx.fr/wp-content/uploads/2025/03/devoxx_fr_25_voxxrin_1000.png", "descriptor": "1000w" },
+      {"url": "https://www.devoxx.fr/wp-content/uploads/2025/03/devoxx_fr_25_voxxrin_2000.png", "descriptor": "2000w" }
+    ]
+   ...
+   },
   ...
 ```
 
 Background used to capture the atmosphere of your event.  
 
+`/theming/headingSrcSet` is not considered mandatory (if not set, `backgroundUrl` will be used instead) and is used to provide **width/resolution-based pictures** in the header of your event (this is going to fill [srcset](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/srcset) heading picture attribute)
+
 This background is used at different places in the app.  
 
 <img width="300" alt="Background_on_pinned_event" src="https://github.com/voxxrin/voxxrin3/assets/603815/1282206f-7eed-4c63-969c-5d159a5b449e">
 
-
 <img width="300" alt="Background_on_event_header" src="https://github.com/voxxrin/voxxrin3/assets/603815/28c40b1a-986f-41a7-907d-a1f07f7bee36">
 
 <img width="300" alt="Background_url_on_My_talks_with_feedbacks" src="https://github.com/voxxrin/voxxrin3/assets/603815/ea4a7569-0fec-4a81-8d47-4d66314e2e7f">
+
+**Note**: even if you provide `/theming/headingSrcSet` entry, `backgroundUrl` remains used on the events listing page.
+
 
 ### /theming/colors [*]
 
@@ -976,6 +1001,42 @@ Tertiary color will be used more rarely:
 <img width="300" alt="Tertiary_color_on_schedule_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/7c0ca066-08c7-42ea-9973-0c85c577b60c">
 
 <img width="300" alt="Tertiary_on_feedback_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/23e3cb6d-3074-4bf8-b91a-2f41ee161e05">
+
+### /theming/headingCustomStyles
+
+```
+  ...
+  "theming": {
+    "headingCustomStyles": {
+      "title": "color: white; font-family: Poppins, sans-serif;",
+      "subTitle": "color: white; font-family: Poppins, sans-serif;",
+      "banner": ""
+    }
+  },
+  ...
+```
+
+Allows to provide custom (inlined) styles for various DOM elements in the header :
+- `title`: use this style to customize header title
+- `subTitle`: use this style to customize header sub-title
+- `banner`: use this style to customize header banner image
+
+### /theming/customGoogleFontFamilies
+
+```
+  ...
+  "theming": {
+    "customGoogleFontFamilies": [
+      "Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900"
+    ]
+  },
+  ...
+```
+
+Allows to provide an array of additional google font urls within your event space.  
+These fonts will then be usable through `/theming/headingCustomStyles` (`Poppins` font can then be referenced in example from previous section).  
+
+**Important note**: imported url will have following pattern: `https://fonts.googleapis.com/css2?family=${googleFontFamilyDescriptor}&display=swap` where `googleFontFamilyDescriptor` is an entry from the `customGoogleFontFamilies` array
 
 
 ## Event Schedule master data & theming
