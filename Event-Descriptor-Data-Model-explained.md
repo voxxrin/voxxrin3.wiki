@@ -1021,22 +1021,27 @@ Allows to provide custom (inlined) styles for various DOM elements in the header
 - `subTitle`: use this style to customize header sub-title
 - `banner`: use this style to customize header banner image
 
-### /theming/customGoogleFontFamilies
+### /theming/customImportedFonts
 
 ```
   ...
   "theming": {
-    "customGoogleFontFamilies": [
-      "Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900"
-    ]
+    "customImportedFonts": [{
+      "provider": "google-fonts",
+      "family": "Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900"
+    }]
   },
   ...
 ```
 
-Allows to provide an array of additional google font urls within your event space.  
+Allows to provide an array of additional imported font urls within your event space.  
 These fonts will then be usable through `/theming/headingCustomStyles` (`Poppins` font can then be referenced in example from previous section).  
 
-**Important note**: imported url will have following pattern: `https://fonts.googleapis.com/css2?family=${googleFontFamilyDescriptor}&display=swap` where `googleFontFamilyDescriptor` is an entry from the `customGoogleFontFamilies` array
+**Important note**: following urls will be imported based on `provider` values below:
+
+| provider | url |
+|----|-----|
+| `google-fonts` | `https://fonts.googleapis.com/css2?family=${family}&display=swap` |
 
 
 ## Event Schedule master data & theming
