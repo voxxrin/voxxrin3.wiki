@@ -1002,6 +1002,36 @@ Tertiary color will be used more rarely:
 
 <img width="300" alt="Tertiary_on_feedback_page" src="https://github.com/voxxrin/voxxrin3/assets/603815/23e3cb6d-3074-4bf8-b91a-2f41ee161e05">
 
+**Important note**: your colors will have to be applicable in **both** `light` and `dark` css colors schemes. If your theme cannot fit in both color schemes, you will be able to provide variants by using `light` and `dark` intermediate nodes for your colors, for example :
+```
+  ...
+  "theming": {
+    "colors": {
+      "light": {
+        "primaryHex": "#78E23A",
+        "primaryContrastHex": "#555555",
+        "secondaryHex": "#FFFFFF",
+        "secondaryContrastHex": "#FF7327",
+        "tertiaryHex": "#FFFFFF",
+        "tertiaryContrastHex": "#8FAADC"
+      },
+      "dark": {
+        "primaryHex": "#555555", // Primary hex and contrast hex are swapped in dark mode
+        "primaryContrastHex": "#78E23A",
+        "secondaryHex": "#FFFFFF",
+        "secondaryContrastHex": "#FF7327",
+        "tertiaryHex": "#FFFFFF",
+        "tertiaryContrastHex": "#8FAADC"
+      }
+    }
+  },
+  ...
+```
+
+This allows following variants in case your theme is "dark by default":
+<img width="800" alt="Devoxx_FR_2025_light_theme" src="https://github.com/user-attachments/assets/ccd250c0-f0f8-4a6a-bbb5-e21040daab13" />
+<img width="800" alt="Devoxx_FR_2025_dark_theme" src="https://github.com/user-attachments/assets/5d9c81f2-588f-4234-bae0-bd6bfbd5ac2e" />
+
 ### /theming/headingCustomStyles
 
 ```
